@@ -6,27 +6,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q1",
   "category": "Núcleo",
   "subcategory": "Organização celular",
-  "question": "Nas células eucarióticas, onde fica a maior parte do material genético (DNA)?",
+  "question": "Nas células eucarióticas, onde fica armazenada a maior parte do DNA?",
   "options": [
    {
     "id": "1-A",
-    "text": "No citoplasma."
+    "text": "Nas mitocôndrias, liberando a energia da respiração celular."
    },
    {
     "id": "1-B",
-    "text": "No núcleo."
+    "text": "No núcleo, organizado principalmente como cromatina."
    },
    {
     "id": "1-C",
-    "text": "Nos ribossomos."
+    "text": "Nos ribossomos, onde ocorre a síntese de proteínas."
    },
    {
     "id": "1-D",
-    "text": "Na membrana plasmática."
+    "text": "No nucléolo, a região onde são montadas as subunidades dos ribossomos."
    }
   ],
   "correctId": "1-B",
-  "explanation": "O núcleo abriga a maior parte do DNA das células eucarióticas, organizado em cromossomos."
+  "explanation": "Na célula eucariótica, a maior parte do DNA fica no núcleo, associada a proteínas como cromatina; nucleoplasma é o meio líquido onde ela se encontra."
  },
  {
   "id": "q2",
@@ -36,49 +36,49 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "2-A",
-    "text": "Armazenar lipídios."
+    "text": "Selecionar as substâncias que entram e saem do núcleo pelos poros da carioteca."
    },
    {
     "id": "2-B",
-    "text": "Produzir ATP."
+    "text": "Produzir RNA ribossômico e montar as subunidades que formarão os ribossomos."
    },
    {
     "id": "2-C",
-    "text": "Participar da produção de RNA ribossômico e da montagem das subunidades dos ribossomos."
+    "text": "Manter o DNA enrolado em histonas durante a interfase, formando a cromatina."
    },
    {
     "id": "2-D",
-    "text": "Controlar a entrada de água na célula."
+    "text": "Armazenar o DNA e controlar as atividades da célula como centro de comando."
    }
   ],
-  "correctId": "2-C",
-  "explanation": "O nucléolo participa da produção dos componentes que formam os ribossomos, responsáveis pela síntese de proteínas."
+  "correctId": "2-B",
+  "explanation": "O nucléolo produz o RNA ribossômico (RNAr) e participa da montagem das subunidades dos ribossomos, responsáveis pela síntese de proteínas."
  },
  {
   "id": "q3",
   "category": "Núcleo",
   "subcategory": "Organização celular",
-  "question": "Como é chamada a estrutura que envolve o núcleo celular?",
+  "question": "Como é chamada a dupla membrana que envolve o núcleo celular?",
   "options": [
    {
     "id": "3-A",
-    "text": "Carioteca, formada por duas membranas."
+    "text": "Carioteca, também chamada de envelope nuclear."
    },
    {
     "id": "3-B",
-    "text": "Parede celular, formada por uma membrana."
+    "text": "Nucleoplasma, o líquido gelatinoso do interior do núcleo."
    },
    {
     "id": "3-C",
-    "text": "Membrana mitocondrial."
+    "text": "Cromatina, o complexo de DNA e proteínas do núcleo interfásico."
    },
    {
     "id": "3-D",
-    "text": "Parede de celulose."
+    "text": "Nucléolo, a região onde são montadas as subunidades dos ribossomos."
    }
   ],
   "correctId": "3-A",
-  "explanation": "A carioteca, também chamada de envelope nuclear, separa o conteúdo do núcleo do citoplasma."
+  "explanation": "A carioteca (envelope nuclear) é a dupla membrana que reveste o núcleo e seleciona a entrada e a saída de substâncias."
  },
  {
   "id": "q4",
@@ -88,23 +88,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "4-A",
-    "text": "Produzir glicose."
+    "text": "Regular a passagem de substâncias entre o núcleo e o citoplasma."
    },
    {
     "id": "4-B",
-    "text": "Realizar a respiração celular."
+    "text": "Produzir RNA ribossômico e montar as subunidades dos ribossomos."
    },
    {
     "id": "4-C",
-    "text": "Duplicar os cromossomos."
+    "text": "Manter o DNA ativo enrolado em nucleossomos mais separados."
    },
    {
     "id": "4-D",
-    "text": "Regular a passagem de substâncias entre o núcleo e o citoplasma."
+    "text": "Realizar a síntese de proteínas a partir do RNA mensageiro."
    }
   ],
-  "correctId": "4-D",
-  "explanation": "Os poros nucleares permitem e controlam a troca de moléculas, como RNAs e proteínas, entre núcleo e citoplasma."
+  "correctId": "4-A",
+  "explanation": "Os poros nucleares permitem e controlam a troca de moléculas, principalmente RNA, entre núcleo e citoplasma."
  },
  {
   "id": "q5",
@@ -114,49 +114,49 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "5-A",
-    "text": "Uma estrutura formada exclusivamente por lipídios."
+    "text": "O líquido gelatinoso que preenche o interior do núcleo celular."
    },
    {
     "id": "5-B",
-    "text": "O conjunto de DNA associado a proteínas no núcleo."
+    "text": "A dupla membrana que envolve o núcleo e seleciona as substâncias."
    },
    {
     "id": "5-C",
-    "text": "Uma organela responsável pela produção de energia."
+    "text": "O conjunto de DNA associado a proteínas no núcleo interfásico."
    },
    {
     "id": "5-D",
-    "text": "Um tipo de membrana celular."
+    "text": "A região do núcleo onde são produzidos os ribossomos celulares."
    }
   ],
-  "correctId": "5-B",
-  "explanation": "A cromatina é formada principalmente por DNA e proteínas. Ela pode se compactar para formar os cromossomos visíveis durante a divisão celular."
+  "correctId": "5-C",
+  "explanation": "A cromatina é o complexo de DNA e proteínas (histonas) do núcleo interfásico; na divisão, ela se condensa e forma os cromossomos."
  },
  {
   "id": "q6",
   "category": "Núcleo",
   "subcategory": "Organização celular",
-  "question": "Durante a divisão celular, a cromatina se compacta e forma estruturas mais facilmente observáveis. Como são chamadas essas estruturas?",
+  "question": "Durante a divisão celular, a cromatina se condensa e forma estruturas mais facilmente observáveis. Como são chamadas essas estruturas?",
   "options": [
    {
     "id": "6-A",
-    "text": "Ribossomos."
+    "text": "Cromátides-irmãs, duas cópias idênticas unidas pelo centrômero."
    },
    {
     "id": "6-B",
-    "text": "Lisossomos."
+    "text": "Nucleossomos, porções de DNA enroladas nas histonas."
    },
    {
     "id": "6-C",
-    "text": "Cromossomos."
+    "text": "Cromossomos, filamentos de cromatina condensados durante a divisão."
    },
    {
     "id": "6-D",
-    "text": "Centríolos."
+    "text": "Centriolos, que se afastam para formar as fibras do fuso."
    }
   ],
   "correctId": "6-C",
-  "explanation": "Os cromossomos são formados pela compactação da cromatina e carregam as informações genéticas."
+  "explanation": "Cromatina e cromossomo são estados diferentes de espiralização do mesmo material: cromatina na interfase e cromossomo condensado na divisão."
  },
  {
   "id": "q7",
@@ -166,23 +166,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "7-A",
-    "text": "Nucleoplasma."
+    "text": "Cromatina, o complexo de DNA e proteínas."
    },
    {
     "id": "7-B",
-    "text": "Citoplasma."
+    "text": "Nucléolo, onde estão o RNAr e as subunidades dos ribossomos."
    },
    {
     "id": "7-C",
-    "text": "Estroma."
+    "text": "Nucleoplasma, o líquido gelatinoso encontrado dentro do núcleo."
    },
    {
     "id": "7-D",
-    "text": "Matriz mitocondrial."
+    "text": "Carioteca, a membrana que reveste e seleciona substâncias."
    }
   ],
-  "correctId": "7-A",
-  "explanation": "O nucleoplasma é o meio interno do núcleo, onde ficam estruturas como a cromatina e o nucléolo."
+  "correctId": "7-C",
+  "explanation": "O nucleoplasma é o meio gelatinoso interno do núcleo, onde ficam a cromatina e o nucléolo."
  },
  {
   "id": "q8",
@@ -192,23 +192,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "8-A",
-    "text": "Todas possuem núcleo organizado."
+    "text": "Possuem núcleo delimitado por carioteca, com poros que controlam a troca de substâncias."
    },
    {
     "id": "8-B",
-    "text": "Possuem DNA dentro de mitocôndrias."
+    "text": "Possuem núcleo delimitado por carioteca, organizado em cromossomos e com nucléolo."
    },
    {
     "id": "8-C",
-    "text": "Não possuem material genético."
+    "text": "Possuem apenas cromatina no núcleo interfásico, sem cromossomos na divisão, como nas eucarióticas."
    },
    {
     "id": "8-D",
-    "text": "Não possuem núcleo delimitado por membrana; seu DNA fica na região chamada nucleoide."
+    "text": "Possuem material genético sem núcleo delimitado por membrana, ao contrário das eucarióticas."
    }
   ],
   "correctId": "8-D",
-  "explanation": "Bactérias e arqueias são procariontes. Elas possuem DNA, mas não têm núcleo envolvido por carioteca."
+  "explanation": "As células procarióticas são apresentadas sem núcleo delimitado; nas eucarióticas, a carioteca envolve o núcleo e seus poros selecionam a passagem de substâncias."
  },
  {
   "id": "q9",
@@ -218,23 +218,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "9-A",
-    "text": "A célula permanece completamente inativa."
+    "text": "A célula cresce, produz RNA, proteínas e organelas e se prepara para a divisão."
    },
    {
     "id": "9-B",
-    "text": "O núcleo desaparece definitivamente."
+    "text": "A célula duplica o DNA na G1, cresce produzindo organelas na fase S e separa as cromátides-irmãs na G2."
    },
    {
     "id": "9-C",
-    "text": "A célula cresce, realiza suas funções e se prepara para a divisão."
+    "text": "A célula separa as cromátides-irmãs e as envia para polos opostos da célula."
    },
    {
     "id": "9-D",
-    "text": "O citoplasma é dividido em duas partes."
+    "text": "A célula divide o citoplasma ao final da divisão, formando duas células-filhas."
    }
   ],
-  "correctId": "9-C",
-  "explanation": "A interfase é um período de intensa atividade celular, no qual a célula cresce e se prepara para uma possível divisão."
+  "correctId": "9-A",
+  "explanation": "A interfase é o período em que a célula não está se dividindo: cresce, produz RNA, proteínas, organelas e ATP, duplica o DNA e se prepara para a divisão."
  },
  {
   "id": "q10",
@@ -244,49 +244,49 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "10-A",
-    "text": "Separação das cromátides-irmãs."
+    "text": "Duplicar o DNA e os centríolos para formar as cromátides-irmãs."
    },
    {
     "id": "10-B",
-    "text": "Crescimento celular e produção de componentes necessários à célula."
+    "text": "Crescimento celular e produção de RNA, proteínas e organelas."
    },
    {
     "id": "10-C",
-    "text": "Divisão do citoplasma."
+    "text": "Produção de mais moléculas orgânicas e checagem da duplicação do DNA."
    },
    {
     "id": "10-D",
-    "text": "Formação de quatro células haploides."
+    "text": "Separar as cromátides-irmãs e enviá-las para polos opostos da célula."
    }
   ],
   "correctId": "10-B",
-  "explanation": "Na G1, a célula cresce, realiza suas atividades e produz moléculas e estruturas necessárias."
+  "explanation": "Na G1 a célula cresce e produz RNA, proteínas e organelas; a duplicação do DNA ocorre na fase S e a checagem, na G2."
  },
  {
   "id": "q11",
   "category": "Interfase",
   "subcategory": "Ciclo celular",
-  "question": "Em qual fase da interfase acontece a duplicação do DNA?",
+  "question": "Em qual fase da interfase acontece a duplicação do DNA e dos centríolos?",
   "options": [
    {
     "id": "11-A",
-    "text": "Fase S."
+    "text": "Fase G1, de crescimento celular e produção de organelas."
    },
    {
     "id": "11-B",
-    "text": "Fase G1."
+    "text": "Fase S, em que o DNA é duplicado para a divisão."
    },
    {
     "id": "11-C",
-    "text": "Fase G2."
+    "text": "Fase G2, de checagem da duplicação concluída."
    },
    {
     "id": "11-D",
-    "text": "Citocinese."
+    "text": "Prófase, quando a cromatina se condensa em cromossomos."
    }
   ],
-  "correctId": "11-A",
-  "explanation": "A letra S vem de síntese. É nessa fase que o DNA é replicado."
+  "correctId": "11-B",
+  "explanation": "A letra S vem de síntese: é na fase S que a quantidade de DNA e os centríolos são duplicados."
  },
  {
   "id": "q12",
@@ -296,23 +296,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "12-A",
-    "text": "Separar os cromossomos homólogos."
+    "text": "Crescer produzindo organelas e aumentar o volume celular, como na G1."
    },
    {
     "id": "12-B",
-    "text": "Realizar a fecundação."
+    "text": "Duplicar o DNA e os centríolos, formando as cromátides-irmãs."
    },
    {
     "id": "12-C",
-    "text": "Dividir o citoplasma."
+    "text": "Continuar produzindo moléculas orgânicas e checar se a duplicação do DNA ocorreu corretamente."
    },
    {
     "id": "12-D",
-    "text": "Continuar o crescimento e preparar a célula para a divisão."
+    "text": "Separar os cromossomos homólogos e enviá-los para polos opostos da célula."
    }
   ],
-  "correctId": "12-D",
-  "explanation": "Na G2, a célula continua se preparando para a divisão e verifica se está pronta para avançar."
+  "correctId": "12-C",
+  "explanation": "Na G2 a célula continua produzindo moléculas orgânicas e faz o ponto de checagem: se a duplicação do DNA estiver correta, ocorre a divisão; se houver danos irreparáveis, pode ocorrer apoptose."
  },
  {
   "id": "q13",
@@ -322,19 +322,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "13-A",
-    "text": "Dois núcleos independentes."
+    "text": "Dois cromossomos homólogos unidos pelo centrômero na placa equatorial."
    },
    {
     "id": "13-B",
-    "text": "Duas membranas nucleares."
+    "text": "Uma cromátide simples, ainda sem duplicação, com apenas um centrômero."
    },
    {
     "id": "13-C",
-    "text": "Duas cromátides-irmãs unidas pelo centrômero."
+    "text": "Duas cromátides-irmãs idênticas, unidas pelo centrômero do cromossomo."
    },
    {
     "id": "13-D",
-    "text": "Duas células completas."
+    "text": "Duas cromátides diferentes, uma de origem paterna e outra materna."
    }
   ],
   "correctId": "13-C",
@@ -344,27 +344,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q14",
   "category": "Interfase",
   "subcategory": "Ciclo celular",
-  "question": "Qual etapa geralmente ocupa a maior parte do ciclo celular?",
+  "question": "No diagrama do ciclo celular da aula, a interfase ocupa cerca de 90% do tempo. O que ela reúne?",
   "options": [
    {
     "id": "14-A",
-    "text": "Anáfase."
+    "text": "Mitose e citocinese, com separação de cromátides e divisão do citoplasma."
    },
    {
     "id": "14-B",
-    "text": "Interfase."
+    "text": "G1, fase S e G2, com crescimento, duplicação do DNA e checagem."
    },
    {
     "id": "14-C",
-    "text": "Telófase."
+    "text": "Meiose I e II, com redução dos cromossomos nos gametas formados."
    },
    {
     "id": "14-D",
-    "text": "Citocinese."
+    "text": "Fecundação e implantação, com união dos gametas e fixação no útero."
    }
   ],
   "correctId": "14-B",
-  "explanation": "A interfase costuma ser a etapa mais longa, pois nela a célula realiza suas atividades e se prepara para dividir."
+  "explanation": "A interfase reúne G1, fase S e G2: a célula cresce, produz moléculas, duplica o DNA na fase S e confere a duplicação na G2, ocupando cerca de 90% do ciclo no diagrama da aula."
  },
  {
   "id": "q15",
@@ -378,15 +378,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "15-B",
-    "text": "Produzir oxigênio."
+    "text": "Duplicar novamente o DNA da célula antes do início da sua divisão celular mitótica."
    },
    {
     "id": "15-C",
-    "text": "Transformar proteínas em glicose."
+    "text": "Alinhar os cromossomos na placa equatorial e separar as cromátides-irmãs para os polos opostos durante a mitose."
    },
    {
     "id": "15-D",
-    "text": "Destruir o núcleo celular."
+    "text": "Dividir o citoplasma e separar as duas células-filhas ao final da divisão celular."
    }
   ],
   "correctId": "15-A",
@@ -400,23 +400,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "16-A",
-    "text": "Produzir exclusivamente células reprodutivas."
+    "text": "Produzir gametas haploides destinados à reprodução sexuada do organismo."
    },
    {
     "id": "16-B",
-    "text": "Reduzir pela metade o número de cromossomos."
+    "text": "Manter o número de cromossomos e gerar duas células-filhas idênticas à célula-mãe."
    },
    {
     "id": "16-C",
-    "text": "Realizar a fecundação."
+    "text": "Reduzir pela metade o número de cromossomos, como ocorre na meiose I."
    },
    {
     "id": "16-D",
-    "text": "Permitir crescimento, renovação e reparação de tecidos."
+    "text": "Formar quatro células diploides com o mesmo número de cromossomos da célula-mãe."
    }
   ],
-  "correctId": "16-D",
-  "explanation": "A mitose permite que o organismo produza novas células para crescer e substituir células antigas ou danificadas."
+  "correctId": "16-B",
+  "explanation": "A mitose é uma divisão equacional: uma célula-mãe gera duas células-filhas geneticamente idênticas e com o mesmo número de cromossomos, permitindo crescimento, renovação e reparo de tecidos."
  },
  {
   "id": "q17",
@@ -430,15 +430,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "17-B",
-    "text": "Quatro células com metade dos cromossomos."
+    "text": "Quatro células-filhas haploides, cada uma com metade dos cromossomos da original."
    },
    {
     "id": "17-C",
-    "text": "Uma única célula sem DNA."
+    "text": "Duas células-filhas diploides, cada uma com o dobro dos cromossomos da célula original."
    },
    {
     "id": "17-D",
-    "text": "Duas células com metade dos cromossomos."
+    "text": "Duas células-filhas haploides, cada uma com metade dos cromossomos da célula original."
    }
   ],
   "correctId": "17-A",
@@ -452,23 +452,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "18-A",
-    "text": "Separação das cromátides-irmãs."
+    "text": "Separação das cromátides-irmãs e migração em direção aos polos opostos da célula."
    },
    {
     "id": "18-B",
-    "text": "Divisão do citoplasma."
+    "text": "Compactação da cromatina em cromossomos e início da organização do fuso mitótico."
    },
    {
     "id": "18-C",
-    "text": "Compactação da cromatina em cromossomos e início da organização do fuso."
+    "text": "Alinhamento dos cromossomos duplicados na placa equatorial da célula."
    },
    {
     "id": "18-D",
-    "text": "Reaparecimento dos núcleos-filhos."
+    "text": "Divisão do citoplasma, separando as duas células-filhas formadas ao final da mitose."
    }
   ],
-  "correctId": "18-C",
-  "explanation": "Na prófase, os cromossomos ficam mais compactos e o fuso celular começa a se organizar."
+  "correctId": "18-B",
+  "explanation": "Na prófase ocorre a preparação e o início da espiralização dos cromossomos para serem movimentados, com os centríolos se afastando e iniciando o fuso."
  },
  {
   "id": "q19",
@@ -478,19 +478,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "19-A",
-    "text": "Telófase."
+    "text": "Prófase, quando a cromatina se condensa e o fuso se organiza."
    },
    {
     "id": "19-B",
-    "text": "Metáfase."
+    "text": "Metáfase, quando os cromossomos se alinham na região central."
    },
    {
     "id": "19-C",
-    "text": "Anáfase."
+    "text": "Anáfase, quando as cromátides-irmãs migram para polos opostos."
    },
    {
     "id": "19-D",
-    "text": "G1."
+    "text": "Telófase, quando novos núcleos se reorganizam ao redor dos cromossomos."
    }
   ],
   "correctId": "19-B",
@@ -504,23 +504,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "20-A",
-    "text": "O DNA é duplicado."
+    "text": "As cromátides-irmãs se separam e migram para polos opostos da célula."
    },
    {
     "id": "20-B",
-    "text": "A carioteca se forma novamente."
+    "text": "A carioteca e o nucléolo se reorganizam ao redor de cada conjunto de cromossomos."
    },
    {
     "id": "20-C",
-    "text": "O citoplasma é dividido."
+    "text": "O citoplasma se divide ao final da mitose, separando as duas células-filhas."
    },
    {
     "id": "20-D",
-    "text": "As cromátides-irmãs se separam e migram para polos opostos."
+    "text": "Os cromossomos se alinham no centro da célula, na placa equatorial."
    }
   ],
-  "correctId": "20-D",
-  "explanation": "Na anáfase, as cromátides-irmãs são separadas e conduzidas para lados opostos da célula."
+  "correctId": "20-A",
+  "explanation": "Na anáfase, os filamentos do fuso puxam as cromátides-irmãs para os polos; ao se separarem, elas passam a se chamar cromossomos."
  },
  {
   "id": "q21",
@@ -534,15 +534,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "21-B",
-    "text": "Duplicação do DNA."
+    "text": "Duplicação do DNA e dos centríolos durante a fase S da interfase."
    },
    {
     "id": "21-C",
-    "text": "União dos gametas."
+    "text": "Alinhamento dos cromossomos duplicados na região central da célula."
    },
    {
     "id": "21-D",
-    "text": "Pareamento dos cromossomos homólogos."
+    "text": "Pareamento dos cromossomos homólogos, com troca de segmentos entre eles."
    }
   ],
   "correctId": "21-A",
@@ -556,19 +556,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "22-A",
-    "text": "Duplicação do material genético."
+    "text": "Duplicação do material genético e dos centríolos durante a fase S da interfase."
    },
    {
     "id": "22-B",
-    "text": "Compactação da cromatina."
+    "text": "Compactação da cromatina em cromossomos visíveis durante a prófase da mitose."
    },
    {
     "id": "22-C",
-    "text": "Divisão do citoplasma, formando células separadas."
+    "text": "Divisão do citoplasma, formando duas células-filhas separadas."
    },
    {
     "id": "22-D",
-    "text": "Produção de ribossomos."
+    "text": "Separação das cromátides-irmãs e migração para os polos opostos da célula."
    }
   ],
   "correctId": "22-C",
@@ -578,23 +578,23 @@ var BIOQUEST_QUESTIONS = [
   "id": "q23",
   "category": "Mitose e meiose",
   "subcategory": "Divisão celular",
-  "question": "Qual é o resultado típico da meiose a partir de uma célula diploide?",
+  "question": "Qual é o resultado típico da meiose ao final das duas divisões, a partir de uma célula diploide?",
   "options": [
    {
     "id": "23-A",
-    "text": "Duas células diploides."
+    "text": "Duas células diploides com o mesmo número de cromossomos da célula original."
    },
    {
     "id": "23-B",
-    "text": "Quatro células haploides."
+    "text": "Quatro células haploides com metade dos cromossomos da célula inicial."
    },
    {
     "id": "23-C",
-    "text": "Uma célula sem cromossomos."
+    "text": "Duas células haploides com cromossomos duplicados, ainda com cromátides-irmãs unidas."
    },
    {
     "id": "23-D",
-    "text": "Duas células sem material genético."
+    "text": "Quatro células diploides formadas após duas divisões equatoriais sucessivas."
    }
   ],
   "correctId": "23-B",
@@ -608,22 +608,22 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "24-A",
-    "text": "Metáfase II."
+    "text": "Metáfase I."
    },
    {
     "id": "24-B",
-    "text": "Anáfase II."
+    "text": "Prófase I."
    },
    {
     "id": "24-C",
-    "text": "Telófase II."
+    "text": "Anáfase II."
    },
    {
     "id": "24-D",
-    "text": "Prófase I."
+    "text": "Prófase II."
    }
   ],
-  "correctId": "24-D",
+  "correctId": "24-B",
   "explanation": "Na prófase I, cromossomos homólogos podem trocar segmentos de DNA, aumentando a variabilidade genética."
  },
  {
@@ -638,15 +638,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "25-B",
-    "text": "A célula haploide possui o dobro."
+    "text": "A célula haploide possui o dobro dos cromossomos da célula diploide."
    },
    {
     "id": "25-C",
-    "text": "Ambas sempre possuem a mesma quantidade."
+    "text": "A célula haploide possui pares completos de cromossomos homólogos."
    },
    {
     "id": "25-D",
-    "text": "A célula haploide não possui cromossomos."
+    "text": "A célula haploide possui um conjunto simples, mas com cromossomos duplicados."
    }
   ],
   "correctId": "25-A",
@@ -660,49 +660,49 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "26-A",
-    "text": "Armazenar DNA."
+    "text": "Liberar a energia de moléculas orgânicas, como a glicose, para produzir ATP utilizável pela célula."
    },
    {
     "id": "26-B",
-    "text": "Produzir cromossomos."
+    "text": "Produzir ATP apenas na glicólise do citosol, sem etapas na mitocôndria."
    },
    {
     "id": "26-C",
-    "text": "Liberar energia de moléculas orgânicas para produzir ATP."
+    "text": "Formar glicose e oxigênio a partir de gás carbônico e água, usando a luz."
    },
    {
     "id": "26-D",
-    "text": "Fabricar luz solar."
+    "text": "Quebrar a glicose sem oxigênio, produzindo etanol ou lactato e apenas 2 ATPs."
    }
   ],
-  "correctId": "26-C",
-  "explanation": "A respiração celular libera energia de moléculas como a glicose, permitindo a produção de ATP, que fornece energia para a célula."
+  "correctId": "26-A",
+  "explanation": "Na respiração, a energia liberada na oxidação das moléculas orgânicas é usada para produzir ATP, fonte de energia prontamente utilizável, além de esqueletos de carbono para a biossíntese."
  },
  {
   "id": "q27",
   "category": "Metabolismo energético",
   "subcategory": "Respiração celular",
-  "question": "Na respiração aeróbica, qual é a função do oxigênio na cadeia transportadora de elétrons?",
+  "question": "Segundo o balanço energético da aula, em qual etapa da respiração aeróbica são produzidos 34 ATPs e onde essa etapa ocorre?",
   "options": [
    {
     "id": "27-A",
-    "text": "Ser transformado diretamente em glicose."
+    "text": "Glicólise, no citosol."
    },
    {
     "id": "27-B",
-    "text": "Atuar como aceptor final de elétrons."
+    "text": "Ciclo de Krebs, na matriz mitocondrial."
    },
    {
     "id": "27-C",
-    "text": "Produzir DNA."
+    "text": "Cadeia transportadora de elétrons, nas cristas mitocondriais."
    },
    {
     "id": "27-D",
-    "text": "Transformar proteínas em cromossomos."
+    "text": "Formação de acetil-CoA, na matriz mitocondrial."
    }
   ],
-  "correctId": "27-B",
-  "explanation": "O oxigênio recebe elétrons no final da cadeia transportadora, permitindo que esse processo da respiração aeróbica continue."
+  "correctId": "27-C",
+  "explanation": "No balanço da aula, a glicólise produz 2 ATPs no citosol e o ciclo de Krebs, 2 ATPs na matriz; a cadeia transportadora de elétrons, nas cristas, produz 34 ATPs, totalizando 38 ATPs."
  },
  {
   "id": "q28",
@@ -712,49 +712,49 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "28-A",
-    "text": "No nucléolo."
+    "text": "No núcleo, com a cromatina durante a interfase."
    },
    {
     "id": "28-B",
-    "text": "Na membrana plasmática."
+    "text": "No cloroplasto, usando a energia luminosa da fotossíntese."
    },
    {
     "id": "28-C",
-    "text": "Nos ribossomos."
+    "text": "Nas mitocôndrias, sendo a glicólise a etapa que ocorre no citosol."
    },
    {
     "id": "28-D",
-    "text": "Nas mitocôndrias."
+    "text": "Nos ribossomos do citoplasma, durante a síntese de proteínas."
    }
   ],
-  "correctId": "28-D",
-  "explanation": "A maior parte das etapas da respiração aeróbica ocorre nas mitocôndrias. A glicólise, porém, acontece no citoplasma."
+  "correctId": "28-C",
+  "explanation": "A respiração ocorre na mitocôndria (membrana interna dobrada em cristas e matriz), exceto a glicólise, que ocorre no citosol."
  },
  {
   "id": "q29",
   "category": "Metabolismo energético",
   "subcategory": "Respiração celular",
-  "question": "Quais são produtos da respiração aeróbica da glicose?",
+  "question": "Quais são os produtos da respiração aeróbica da glicose?",
   "options": [
    {
     "id": "29-A",
-    "text": "Gás carbônico, água e ATP."
+    "text": "Glicose e oxigênio, os mesmos insumos consumidos no início do processo."
    },
    {
     "id": "29-B",
-    "text": "Apenas oxigênio e glicose."
+    "text": "Gás carbônico, água e glicose, sem produção de ATP."
    },
    {
     "id": "29-C",
-    "text": "Nitrogênio e proteínas."
+    "text": "Oxigênio, água e ATP, com liberação da energia da glicose."
    },
    {
     "id": "29-D",
-    "text": "DNA e RNA."
+    "text": "Gás carbônico, água e ATP, com liberação da energia da glicose."
    }
   ],
-  "correctId": "29-A",
-  "explanation": "Na respiração aeróbica, a glicose é degradada, formando gás carbônico e água, com liberação de energia armazenada em ATP."
+  "correctId": "29-D",
+  "explanation": "Na respiração aeróbica, a glicose é oxidada completamente, formando gás carbônico e água e liberando energia armazenada em ATP (38 ATPs no material da aula)."
  },
  {
   "id": "q30",
@@ -764,19 +764,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "30-A",
-    "text": "Sempre precisa de luz solar."
+    "text": "Ocorre na matriz mitocondrial, durante as etapas do ciclo de Krebs."
    },
    {
     "id": "30-B",
-    "text": "Acontece exclusivamente dentro do núcleo."
+    "text": "Utiliza o oxigênio como aceptor final de elétrons na cadeia respiratória."
    },
    {
     "id": "30-C",
-    "text": "Pode ocorrer sem a utilização de oxigênio."
+    "text": "Pode ocorrer na ausência de oxigênio, produzindo ATP no citoplasma."
    },
    {
     "id": "30-D",
-    "text": "Só acontece em células vegetais."
+    "text": "Produz cerca de 2 ATPs na cadeia respiratória mitocondrial, nas cristas da mitocôndria."
    }
   ],
   "correctId": "30-C",
@@ -790,23 +790,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "31-A",
-    "text": "Formação de lactato e regeneração de NAD+, permitindo a continuidade da glicólise."
+    "text": "Formação de lactato a partir do piruvato, sem utilização de oxigênio."
    },
    {
     "id": "31-B",
-    "text": "Produção de etanol como principal produto."
+    "text": "Produção de etanol e gás carbônico, como na fermentação realizada pelas leveduras."
    },
    {
     "id": "31-C",
-    "text": "Liberação de oxigênio."
+    "text": "Consumo de oxigênio como aceptor final de elétrons na cadeia respiratória."
    },
    {
     "id": "31-D",
-    "text": "Produção de glicose dentro do cloroplasto."
+    "text": "Formação de gás carbônico e água ao final da respiração aeróbica completa."
    }
   ],
   "correctId": "31-A",
-  "explanation": "Na fermentação lática, ocorre formação de lactato e regeneração de NAD+, que permite a continuidade da glicólise."
+  "explanation": "Na fermentação lática, o piruvato é transformado em lactato, sem utilização de oxigênio; é o que ocorre, por exemplo, nas células musculares."
  },
  {
   "id": "q32",
@@ -816,19 +816,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "32-A",
-    "text": "Oxigênio."
+    "text": "Lactato, formado nas células musculares durante a fermentação lática."
    },
    {
     "id": "32-B",
-    "text": "Clorofila."
+    "text": "Glicose e oxigênio, produzidos no cloroplasto durante a fotossíntese."
    },
    {
     "id": "32-C",
-    "text": "Gás nitrogênio."
+    "text": "Gás carbônico e água, liberados ao final da respiração aeróbica completa."
    },
    {
     "id": "32-D",
-    "text": "Etanol e gás carbônico."
+    "text": "Etanol e gás carbônico, com pequeno saldo de ATP para a levedura."
    }
   ],
   "correctId": "32-D",
@@ -842,19 +842,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "33-A",
-    "text": "Lisossomo."
+    "text": "Lisossomo, onde ocorre a digestão intracelular de partículas."
    },
    {
     "id": "33-B",
-    "text": "Cloroplasto."
+    "text": "Cloroplasto, onde a luz é usada para produzir glicose e oxigênio."
    },
    {
     "id": "33-C",
-    "text": "Mitocôndria."
+    "text": "Mitocôndria, onde a glicose é quebrada para produzir ATP."
    },
    {
     "id": "33-D",
-    "text": "Ribossomo."
+    "text": "Ribossomo, onde são montadas as proteínas da célula."
    }
   ],
   "correctId": "33-B",
@@ -868,19 +868,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "34-A",
-    "text": "Apenas oxigênio e glicose."
+    "text": "Oxigênio, glicose e energia química liberada na respiração celular."
    },
    {
     "id": "34-B",
-    "text": "Nitrogênio e ATP exclusivamente."
+    "text": "Nitrogênio, sais minerais e energia de reações químicas inorgânicas."
    },
    {
     "id": "34-C",
-    "text": "Gás carbônico, água e energia luminosa."
+    "text": "Gás carbônico, água e a energia luminosa captada no cloroplasto."
    },
    {
     "id": "34-D",
-    "text": "Proteínas e sais minerais exclusivamente."
+    "text": "Proteínas, sais minerais e gás carbônico absorvido pelas raízes das plantas."
    }
   ],
   "correctId": "34-C",
@@ -894,19 +894,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "35-A",
-    "text": "Matéria orgânica, como glicose, e oxigênio."
+    "text": "Matéria orgânica, como a glicose, e oxigênio liberado durante o processo."
    },
    {
     "id": "35-B",
-    "text": "Apenas gás carbônico."
+    "text": "Gás carbônico e água, consumidos em seguida pela respiração celular."
    },
    {
     "id": "35-C",
-    "text": "Somente nitrogênio."
+    "text": "Etanol e gás carbônico, formados pelas leveduras na fermentação alcoólica."
    },
    {
     "id": "35-D",
-    "text": "Apenas sais minerais."
+    "text": "Lactato e ATP, acumulados nas células musculares durante exercício intenso."
    }
   ],
   "correctId": "35-A",
@@ -916,27 +916,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q36",
   "category": "Metabolismo energético",
   "subcategory": "Fotossíntese",
-  "question": "De qual substância vem o oxigênio liberado durante a fotossíntese?",
+  "question": "Na fotossíntese, o que a célula produz e o que ela consome?",
   "options": [
    {
     "id": "36-A",
-    "text": "Do gás carbônico."
+    "text": "Consome glicose e oxigênio e produz gás carbônico, água e ATP."
    },
    {
     "id": "36-B",
-    "text": "Da glicose."
+    "text": "Consome gás carbônico e água na luz e produz glicose e oxigênio."
    },
    {
     "id": "36-C",
-    "text": "Da clorofila."
+    "text": "Consome lactato e produz etanol e gás carbônico, como na fermentação."
    },
    {
     "id": "36-D",
-    "text": "Da água."
+    "text": "Consome substâncias inorgânicas e energia química, sem usar a luz, como na quimiossíntese."
    }
   ],
-  "correctId": "36-D",
-  "explanation": "O oxigênio liberado na fotossíntese vem da quebra de moléculas de água durante as reações dependentes de luz."
+  "correctId": "36-B",
+  "explanation": "A fotossíntese produz substâncias orgânicas (glicose) e oxigênio a partir de gás carbônico e água na presença de luz; é o inverso dos insumos e produtos da respiração."
  },
  {
   "id": "q37",
@@ -946,11 +946,11 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "37-A",
-    "text": "Exclusivamente da luz solar."
+    "text": "Da energia luminosa captada pela clorofila durante a fotossíntese."
    },
    {
     "id": "37-B",
-    "text": "Do movimento dos animais."
+    "text": "Da energia liberada na quebra completa da glicose durante a respiração celular."
    },
    {
     "id": "37-C",
@@ -958,7 +958,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "37-D",
-    "text": "Da energia elétrica das tempestades."
+    "text": "Da energia obtida na fermentação da glicose sem utilização de oxigênio."
    }
   ],
   "correctId": "37-C",
@@ -972,19 +972,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "38-A",
-    "text": "Todos os animais."
+    "text": "Animais que realizam fermentação lática nas células musculares."
    },
    {
     "id": "38-B",
-    "text": "Certas bactérias e arqueias."
+    "text": "Certas bactérias e arqueias que vivem em ambientes sem luz solar."
    },
    {
     "id": "38-C",
-    "text": "Todos os fungos."
+    "text": "Fungos como as leveduras que fazem fermentação alcoólica do açúcar."
    },
    {
     "id": "38-D",
-    "text": "Exclusivamente as plantas."
+    "text": "Plantas que realizam fotossíntese nos cloroplastos durante o dia."
    }
   ],
   "correctId": "38-B",
@@ -998,19 +998,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "39-A",
-    "text": "Permite produzir matéria orgânica a partir de carbono inorgânico usando energia química, mesmo sem luz solar."
+    "text": "Produz matéria orgânica a partir de carbono inorgânico com energia química, mesmo sem luz."
    },
    {
     "id": "39-B",
-    "text": "Não necessita de energia."
+    "text": "Produzir glicose e oxigênio a partir de água e gás carbônico, usando energia luminosa."
    },
    {
     "id": "39-C",
-    "text": "Transforma ATP em luz."
+    "text": "Liberar energia ao quebrar a glicose sem oxigênio, formando etanol nas leveduras."
    },
    {
     "id": "39-D",
-    "text": "Acontece em todos os animais."
+    "text": "Quebrar moléculas orgânicas na mitocôndria, liberando gás carbônico e ATP."
    }
   ],
   "correctId": "39-A",
@@ -1024,19 +1024,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "40-A",
-    "text": "A divisão do citoplasma."
+    "text": "A divisão do citoplasma, separando duas células-filhas após a mitose."
    },
    {
     "id": "40-B",
-    "text": "A implantação do embrião."
+    "text": "A fixação do blastocisto no endométrio do útero, dias após a fecundação."
    },
    {
     "id": "40-C",
-    "text": "A produção de hormônios."
+    "text": "A sucessiva divisão do zigoto por mitose, formando os blastômeros do embrião."
    },
    {
     "id": "40-D",
-    "text": "A união dos gametas masculino e feminino."
+    "text": "A união do gameta masculino com o gameta feminino, formando o zigoto."
    }
   ],
   "correctId": "40-D",
@@ -1046,23 +1046,23 @@ var BIOQUEST_QUESTIONS = [
   "id": "q41",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Embriologia",
-  "question": "Como é chamada a primeira célula formada após a fecundação?",
+  "question": "Após a união do espermatozoide com o óvulo, qual é o nome da célula que dá início ao desenvolvimento embrionário?",
   "options": [
    {
     "id": "41-A",
-    "text": "Morula."
+    "text": "Mórula, conjunto de blastômeros formado após as clivagens."
    },
    {
     "id": "41-B",
-    "text": "Zigoto."
+    "text": "Zigoto, célula resultante da fecundação."
    },
    {
     "id": "41-C",
-    "text": "Blastocisto."
+    "text": "Blastocisto, estágio com cavidade e trofoblasto."
    },
    {
     "id": "41-D",
-    "text": "Placenta."
+    "text": "Gástrula, estágio com folhetos embrionários."
    }
   ],
   "correctId": "41-B",
@@ -1072,261 +1072,261 @@ var BIOQUEST_QUESTIONS = [
   "id": "q42",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Embriologia",
-  "question": "O que acontece durante a segmentação embrionária?",
+  "question": "Durante a segmentação embrionária, como mudam o número de células e o volume total do embrião?",
   "options": [
    {
     "id": "42-A",
-    "text": "O zigoto passa por sucessivas divisões mitóticas, formando células chamadas blastômeros."
+    "text": "O número de células aumenta por clivagens, sem aumento do volume total."
    },
    {
     "id": "42-B",
-    "text": "O embrião realiza fotossíntese."
+    "text": "O número de células aumenta por clivagens, com aumento do volume total."
    },
    {
     "id": "42-C",
-    "text": "O blastocisto se implanta no útero."
+    "text": "O número de células diminui por fusões, com volume total constante."
    },
    {
     "id": "42-D",
-    "text": "São produzidos gametas adultos."
+    "text": "O número de células permanece único, com volume dobrado a cada divisão."
    }
   ],
   "correctId": "42-A",
-  "explanation": "Na segmentação, o zigoto se divide repetidamente por mitose, formando várias células embrionárias."
+  "explanation": "Na segmentação, o zigoto se divide repetidamente por mitose, formando blastômeros; o número de células aumenta sem alterar o volume total do embrião."
  },
  {
   "id": "q43",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Embriologia",
-  "question": "O que é implantação (nidação)?",
+  "question": "Após a fecundação, em que ordem o embrião passa pelas etapas iniciais do desenvolvimento?",
   "options": [
    {
     "id": "43-A",
-    "text": "A união dos gametas."
+    "text": "Gastrulação, depois segmentação e, por fim, organogênese."
    },
    {
     "id": "43-B",
-    "text": "A liberação do óvulo pelo ovário."
+    "text": "Segmentação do zigoto, formação da blástula com blastocele e gastrulação."
    },
    {
     "id": "43-C",
-    "text": "A fixação do blastocisto no endométrio do útero."
+    "text": "Organogênese dos folhetos, depois segmentação e, por fim, blástula."
    },
    {
     "id": "43-D",
-    "text": "A produção de espermatozoides."
+    "text": "Implantação do blastocisto, depois fecundação e, por fim, segmentação."
    }
   ],
-  "correctId": "43-C",
-  "explanation": "A implantação ocorre quando o blastocisto se fixa no endométrio, que reveste internamente o útero."
+  "correctId": "43-B",
+  "explanation": "O desenvolvimento embrionário segue: segmentação (clivagem do zigoto em blastômeros), formação da blástula/blastocele e gastrulação, com formação dos folhetos embrionários."
  },
  {
   "id": "q44",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Métodos contraceptivos",
-  "question": "Qual método contraceptivo também ajuda a reduzir o risco de transmissão de muitas ISTs?",
+  "question": "A camisinha é um método contraceptivo de barreira. Qual é a sua ação?",
   "options": [
    {
     "id": "44-A",
-    "text": "Pílula hormonal."
+    "text": "Libera hormônios que impedem a ovulação ao longo do ciclo menstrual."
    },
    {
     "id": "44-B",
-    "text": "Preservativo (camisinha)."
+    "text": "Impede o contato dos espermatozoides com o óvulo durante a relação sexual."
    },
    {
     "id": "44-C",
-    "text": "DIU de cobre."
+    "text": "É inserida no útero e libera cobre que dificulta a ação dos espermatozoides."
    },
    {
     "id": "44-D",
-    "text": "Antibiótico."
+    "text": "É um pequeno bastão sob a pele que libera hormônios continuamente."
    }
   ],
   "correctId": "44-B",
-  "explanation": "O preservativo é um método de barreira que reduz o risco de gravidez e de transmissão de muitas ISTs quando utilizado corretamente."
+  "explanation": "A camisinha é um método de barreira: impede o contato dos espermatozoides com o óvulo durante a relação sexual, prevenindo a gravidez."
  },
  {
   "id": "q45",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Métodos contraceptivos",
-  "question": "Qual afirmação sobre a pílula anticoncepcional hormonal está correta?",
+  "question": "Os anticoncepcionais hormonais injetável e adesivo atuam impedindo a ovulação e a passagem dos espermatozoides. Eles protegem contra ISTs?",
   "options": [
    {
     "id": "45-A",
-    "text": "Pode impedir a ovulação, mas não protege contra ISTs."
+    "text": "Sim, porque os hormônios impedem a entrada dos espermatozoides no útero."
    },
    {
     "id": "45-B",
-    "text": "É uma vacina contra vírus."
+    "text": "Não, porque atuam apenas sobre a ovulação e não formam barreira de contato."
    },
    {
     "id": "45-C",
-    "text": "Funciona apenas como método de barreira."
+    "text": "Sim, porque a injeção mensal elimina vírus e bactérias da relação."
    },
    {
     "id": "45-D",
-    "text": "Elimina todas as infecções bacterianas."
+    "text": "Não, porque os hormônios são eliminados antes da relação sexual."
    }
   ],
-  "correctId": "45-A",
-  "explanation": "Muitos anticoncepcionais hormonais agem inibindo a ovulação. Eles não oferecem proteção contra ISTs."
+  "correctId": "45-B",
+  "explanation": "Injetável e adesivo são hormonais e impedem a ovulação; não formam barreira de contato e, por isso, não protegem contra ISTs — essa proteção é da camisinha."
  },
  {
   "id": "q46",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Métodos contraceptivos",
-  "question": "Qual é uma característica do DIU de cobre?",
+  "question": "Qual método contraceptivo hormonal atua impedindo a ovulação e a passagem dos espermatozoides para o útero?",
   "options": [
    {
     "id": "46-A",
-    "text": "É um método que libera espermatozoides."
+    "text": "A camisinha, método de barreira usado durante a relação sexual."
    },
    {
     "id": "46-B",
-    "text": "É uma pílula hormonal."
+    "text": "O anticoncepcional injetável, de aplicação mensal ou trimestral."
    },
    {
     "id": "46-C",
-    "text": "É um dispositivo sem hormônios que dificulta a ação dos espermatozoides."
+    "text": "O implante em bastão sob a pele, de liberação hormonal contínua."
    },
    {
     "id": "46-D",
-    "text": "É uma vacina."
+    "text": "O diafragma, barreira colocada antes da relação sexual."
    }
   ],
-  "correctId": "46-C",
-  "explanation": "O DIU de cobre não contém hormônios. O cobre interfere na função dos espermatozoides e dificulta a fecundação."
+  "correctId": "46-B",
+  "explanation": "O anticoncepcional injetável é hormonal, de aplicação mensal ou trimestral, e atua impedindo a ovulação e a passagem dos espermatozoides para o interior do útero."
  },
  {
   "id": "q47",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Métodos contraceptivos",
-  "question": "Qual afirmação sobre a contracepção de emergência está correta?",
+  "question": "Qual afirmação sobre a contracepção de emergência, tomada em até 72 horas após a relação, está correta?",
   "options": [
    {
     "id": "47-A",
-    "text": "Protege contra todas as ISTs."
+    "text": "Também reduz o risco de ISTs, ao agir como barreira física durante a relação sexual."
    },
    {
     "id": "47-B",
-    "text": "É um método de proteção permanente."
+    "text": "Pode ser usada rotineiramente, como método contínuo aplicado a cada ciclo menstrual."
    },
    {
     "id": "47-C",
-    "text": "Interrompe uma gravidez já estabelecida."
+    "text": "Age após a implantação, interrompendo uma gravidez já estabelecida no útero."
    },
    {
     "id": "47-D",
-    "text": "Pode reduzir o risco de gravidez principalmente atrasando ou impedindo a ovulação, mas não protege contra ISTs."
+    "text": "Reduz o risco de gravidez após a relação, sendo mais eficaz quanto mais cedo for tomada."
    }
   ],
   "correctId": "47-D",
-  "explanation": "A contracepção de emergência pode reduzir o risco de gravidez após uma relação desprotegida. Não é método de prevenção de ISTs nem interrompe uma gravidez já estabelecida."
+  "explanation": "Tomada em até 72 horas após a relação, quanto antes melhor, a contracepção de emergência reduz o risco de gravidez; não é método de uso rotineiro nem prevenção de ISTs."
  },
  {
   "id": "q48",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "ISTs",
-  "question": "Qual destas ISTs é causada por uma bactéria chamada Treponema pallidum?",
+  "question": "Como o câncer do colo do útero é apresentado na aula, no contexto das ISTs?",
   "options": [
    {
     "id": "48-A",
-    "text": "Sífilis."
+    "text": "Como um câncer pouco frequente, sem relação com infecções sexualmente transmissíveis."
    },
    {
     "id": "48-B",
-    "text": "HPV."
+    "text": "Como o terceiro câncer mais incidente entre as mulheres no Brasil, associado ao HPV."
    },
    {
     "id": "48-C",
-    "text": "HIV/AIDS."
+    "text": "Como uma infecção bacteriana curável com antibiótico em poucos dias de tratamento."
    },
    {
     "id": "48-D",
-    "text": "Herpes."
+    "text": "Como uma doença exclusivamente de homens, sem ocorrência entre mulheres."
    }
   ],
-  "correctId": "48-A",
-  "explanation": "A sífilis é uma infecção bacteriana causada pela bactéria Treponema pallidum."
+  "correctId": "48-B",
+  "explanation": "Na aula, o câncer do colo do útero é apresentado como o terceiro mais incidente entre as mulheres no Brasil, associado ao HPV."
  },
  {
   "id": "q49",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "ISTs",
-  "question": "Qual é uma característica do HIV?",
+  "question": "O herpes genital caracteriza-se por bolhas que podem voltar a aparecer. Qual é a explicação ensinada para isso?",
   "options": [
    {
     "id": "49-A",
-    "text": "Ataca diretamente os ossos."
+    "text": "A doença fica ativa no corpo e as bolhas podem se formar novamente."
    },
    {
     "id": "49-B",
-    "text": "Altera o tipo sanguíneo."
+    "text": "O vírus é eliminado pelo antibiótico e volta por nova infecção."
    },
    {
     "id": "49-C",
-    "text": "Afeta o sistema imunológico, especialmente os linfócitos T CD4."
+    "text": "A vacina contra HPV reativa o vírus do herpes no organismo."
    },
    {
     "id": "49-D",
-    "text": "É uma bactéria que provoca problemas digestivos."
+    "text": "As bolhas somem porque a bactéria muda de lugar no corpo."
    }
   ],
-  "correctId": "49-C",
-  "explanation": "O HIV ataca células importantes da defesa do organismo, especialmente os linfócitos T CD4."
+  "correctId": "49-A",
+  "explanation": "No herpes genital não há cura: a doença fica ativa no corpo, causa ardência, coceira e dor, e as bolhas podem se formar novamente conforme o sistema imune."
  },
  {
   "id": "q50",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "ISTs",
-  "question": "Qual afirmação sobre as ISTs é verdadeira?",
+  "question": "Uma pessoa percebe coceira, irritação ou dor na região genital. Segundo a aula, o que ela deve fazer?",
   "options": [
    {
     "id": "50-A",
-    "text": "Todas causam sintomas imediatamente."
+    "text": "Aguardar, porque esses sintomas sempre desaparecem sozinhos."
    },
    {
     "id": "50-B",
-    "text": "Todas são causadas por bactérias."
+    "text": "Ignorar, porque ISTs não precisam de acompanhamento de saúde."
    },
    {
     "id": "50-C",
-    "text": "Só podem afetar adultos."
+    "text": "Procurar ajuda em um posto de saúde próximo de sua casa."
    },
    {
     "id": "50-D",
-    "text": "Algumas podem não apresentar sintomas visíveis."
+    "text": "Tomar antibiótico por conta própria para eliminar o vírus."
    }
   ],
-  "correctId": "50-D",
-  "explanation": "Muitas ISTs podem ser assintomáticas. Por isso, prevenção, testagem e acompanhamento de saúde são importantes."
+  "correctId": "50-C",
+  "explanation": "Ao notar sintomas como coceira, irritação ou dor na região genital, deve-se procurar ajuda em um posto de saúde próximo de casa, com acompanhamento de um profissional de saúde."
  },
  {
   "id": "q51",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "ISTs",
-  "question": "Qual afirmação sobre a vacina contra o HPV está correta?",
+  "question": "Qual método contraceptivo listado na aula também funciona como barreira durante a relação sexual?",
   "options": [
    {
     "id": "51-A",
-    "text": "Protege contra todas as ISTs existentes."
+    "text": "A pílula anticoncepcional tomada diariamente."
    },
    {
     "id": "51-B",
-    "text": "Reduz o risco de infecção por tipos de HPV associados a alguns cânceres e verrugas, mas não protege contra todas as ISTs."
+    "text": "O anticoncepcional injetável mensal ou trimestral."
    },
    {
     "id": "51-C",
-    "text": "É um tratamento para HIV."
+    "text": "O adesivo aplicado na pele por sete dias."
    },
    {
     "id": "51-D",
-    "text": "Previne todas as doenças bacterianas."
+    "text": "A camisinha, usada durante a relação sexual."
    }
   ],
-  "correctId": "51-B",
-  "explanation": "A vacinação contra HPV ajuda a prevenir infecções por tipos importantes do vírus, mas não substitui outros cuidados de prevenção."
+  "correctId": "51-D",
+  "explanation": "A camisinha é o método de barreira listado na aula: fica entre os parceiros durante a relação e impede o contato dos espermatozoides com o óvulo."
  },
  {
   "id": "q52",
@@ -1336,19 +1336,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "52-A",
-    "text": "Planetas."
+    "text": "As células isoladas, com suas organelas e estruturas."
    },
    {
     "id": "52-B",
-    "text": "Apenas genes."
+    "text": "Os órgãos do corpo humano e seus sistemas integrados."
    },
    {
     "id": "52-C",
-    "text": "Tecidos dos seres vivos."
+    "text": "Os tecidos dos seres vivos e sua organização celular."
    },
    {
     "id": "52-D",
-    "text": "Átomos."
+    "text": "O desenvolvimento embrionário, da fecundação ao feto."
    }
   ],
   "correctId": "52-C",
@@ -1358,23 +1358,23 @@ var BIOQUEST_QUESTIONS = [
   "id": "q53",
   "category": "Histologia",
   "subcategory": "Tecidos",
-  "question": "Qual é uma das funções do tecido epitelial?",
+  "question": "Pele, revestimento interno do intestino e glândulas como as salivares e sudoríparas são formados por qual tecido?",
   "options": [
    {
     "id": "53-A",
-    "text": "Revestir superfícies, revestir cavidades e formar glândulas."
+    "text": "Tecido epitelial."
    },
    {
     "id": "53-B",
-    "text": "Armazenar exclusivamente DNA."
+    "text": "Tecido conjuntivo."
    },
    {
     "id": "53-C",
-    "text": "Produzir tecido ósseo por contração."
+    "text": "Tecido muscular."
    },
    {
     "id": "53-D",
-    "text": "Realizar apenas impulsos nervosos."
+    "text": "Tecido nervoso."
    }
   ],
   "correctId": "53-A",
@@ -1384,105 +1384,105 @@ var BIOQUEST_QUESTIONS = [
   "id": "q54",
   "category": "Histologia",
   "subcategory": "Tecidos",
-  "question": "Qual característica é típica do tecido epitelial?",
+  "question": "Qual tecido pode se originar dos três folhetos embrionários — ectoderme, mesoderme e endoderme?",
   "options": [
    {
     "id": "54-A",
-    "text": "Células muito afastadas e matriz extracelular abundante."
+    "text": "Tecido conjuntivo, originado apenas da mesoderme."
    },
    {
     "id": "54-B",
-    "text": "Apenas células em meio líquido."
+    "text": "Tecido muscular, originado apenas da mesoderme."
    },
    {
     "id": "54-C",
-    "text": "É formado exclusivamente por minerais."
+    "text": "Tecido nervoso, originado apenas da ectoderme."
    },
    {
     "id": "54-D",
-    "text": "Células muito próximas umas das outras, com pouca matriz extracelular."
+    "text": "Tecido epitelial, que reveste superfícies e forma glândulas."
    }
   ],
   "correctId": "54-D",
-  "explanation": "As células epiteliais ficam bem unidas, formando revestimentos e estruturas de proteção ou secreção."
+  "explanation": "O tecido epitelial é o único que pode se originar dos três folhetos embrionários; ele reveste superfícies e forma glândulas."
  },
  {
   "id": "q55",
   "category": "Histologia",
   "subcategory": "Tecidos",
-  "question": "Qual é uma das principais funções do tecido conjuntivo?",
+  "question": "Diferente dos demais tecidos, formados principalmente por células, qual tecido tem a matriz extracelular como principal componente?",
   "options": [
    {
     "id": "55-A",
-    "text": "Transmitir impulsos nervosos exclusivamente."
+    "text": "Tecido epitelial, de células justapostas, pouca matriz e sem vasos."
    },
    {
     "id": "55-B",
-    "text": "Sustentar, conectar e preencher estruturas do organismo."
+    "text": "Tecido conjuntivo, de abundante matriz extracelular que sustenta, conecta e preenche."
    },
    {
     "id": "55-C",
-    "text": "Realizar contrações para gerar movimento."
+    "text": "Tecido muscular, de células alongadas com actina e miosina e pouca matriz."
    },
    {
     "id": "55-D",
-    "text": "Revestir exclusivamente o intestino."
+    "text": "Tecido nervoso, sem matriz extracelular, especializado em impulsos."
    }
   ],
   "correctId": "55-B",
-  "explanation": "O tecido conjuntivo ajuda a sustentar e conectar outras estruturas, geralmente apresentando bastante matriz extracelular."
+  "explanation": "No tecido conjuntivo, o principal componente é a matriz extracelular abundante, que sustenta, conecta e preenche estruturas; nos demais tecidos predominam as células."
  },
  {
   "id": "q56",
   "category": "Histologia",
   "subcategory": "Tecidos",
-  "question": "O que caracteriza o tecido muscular?",
+  "question": "Qual tecido é formado por células alongadas, ricas em actina e miosina, responsáveis pela contração que produz movimentos do corpo?",
   "options": [
    {
     "id": "56-A",
-    "text": "Armazenamento de informações genéticas."
+    "text": "Tecido epitelial."
    },
    {
     "id": "56-B",
-    "text": "Transporte exclusivo de oxigênio."
+    "text": "Tecido conjuntivo."
    },
    {
     "id": "56-C",
-    "text": "Capacidade de contração, permitindo movimentos."
+    "text": "Tecido muscular."
    },
    {
     "id": "56-D",
-    "text": "Produção exclusiva de anticorpos."
+    "text": "Tecido nervoso."
    }
   ],
   "correctId": "56-C",
-  "explanation": "As células musculares conseguem se contrair, produzindo movimentos do corpo e de órgãos internos."
+  "explanation": "As células musculares são alongadas e ricas em actina e miosina, proteínas da contração; ao se contraírem, produzem movimentos do corpo e de órgãos internos."
  },
  {
   "id": "q57",
   "category": "Histologia",
   "subcategory": "Tecidos",
-  "question": "Qual é a principal função do tecido nervoso?",
+  "question": "Qual tecido apresenta o maior metabolismo do corpo, é altamente vascularizado e recebe estímulos transformando-os em impulsos nervosos?",
   "options": [
    {
     "id": "57-A",
-    "text": "Receber, processar e transmitir informações por sinais nervosos."
+    "text": "Tecido nervoso, de maior metabolismo, altamente vascularizado, que transmite impulsos."
    },
    {
     "id": "57-B",
-    "text": "Armazenar gordura exclusivamente."
+    "text": "Tecido muscular, de segundo maior metabolismo, vascularizado, que se contrai."
    },
    {
     "id": "57-C",
-    "text": "Revestir a superfície da pele."
+    "text": "Tecido epitelial, avascularizado, de células justapostas."
    },
    {
     "id": "57-D",
-    "text": "Formar a matriz dos ossos."
+    "text": "Tecido conjuntivo, de abundante matriz e vascularizado, exceto a cartilagem."
    }
   ],
   "correctId": "57-A",
-  "explanation": "O tecido nervoso participa da comunicação e coordenação das atividades do organismo."
+  "explanation": "O tecido nervoso tem o maior metabolismo corporal, é altamente vascularizado e participa da comunicação e coordenação do organismo ao receber, interpretar e transmitir impulsos."
  },
  {
   "id": "q58",
@@ -1492,19 +1492,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "58-A",
-    "text": "Porque é formado por células musculares."
+    "text": "Possui células contráteis alongadas, ricas em actina e miosina."
    },
    {
     "id": "58-B",
-    "text": "Porque reveste a superfície do corpo."
+    "text": "Reveste superfícies corporais com células bem justapostas."
    },
    {
     "id": "58-C",
-    "text": "Porque transmite apenas impulsos elétricos."
+    "text": "Conduz impulsos nervosos por meio de neurônios especializados."
    },
    {
     "id": "58-D",
-    "text": "Porque possui células suspensas em uma matriz extracelular líquida chamada plasma."
+    "text": "Tem células suspensas em matriz extracelular líquida, o plasma."
    }
   ],
   "correctId": "58-D",
@@ -1518,19 +1518,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "59-A",
-    "text": "É um tecido muscular que se contrai."
+    "text": "Células alongadas que se contraem para gerar movimento."
    },
    {
     "id": "59-B",
-    "text": "É um tecido conjuntivo com matriz flexível, que oferece suporte e amortecimento."
+    "text": "Matriz flexível e resistente que sustenta e amortece."
    },
    {
     "id": "59-C",
-    "text": "É um tecido epitelial que reveste cavidades."
+    "text": "Células justapostas que revestem cavidades e formam glândulas."
    },
    {
     "id": "59-D",
-    "text": "É um tecido nervoso que transmite impulsos."
+    "text": "Células especializadas que conduzem impulsos nervosos pelo corpo."
    }
   ],
   "correctId": "59-B",
@@ -1544,19 +1544,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "60-A",
-    "text": "É voluntário e não estriado."
+    "text": "É voluntário e estriado, com células multinucleadas e núcleo periférico."
    },
    {
     "id": "60-B",
-    "text": "É voluntário e estriado."
+    "text": "É involuntário e não estriado, com células fusiformes e núcleo central."
    },
    {
     "id": "60-C",
-    "text": "É estriado e involuntário, com contração rítmica (sístole e diástole)."
+    "text": "É estriado e involuntário, com contração rítmica em sístole e diástole."
    },
    {
     "id": "60-D",
-    "text": "Todos os músculos são voluntários."
+    "text": "É voluntário e não estriado, com contração lenta nos órgãos digestivos."
    }
   ],
   "correctId": "60-C",
@@ -1578,11 +1578,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "61-C",
-    "text": "Nucleossomo, histonas, ribossomos e centríolos."
+    "text": "Carioteca, nucleossomo, histonas e nucleoplasma."
    },
    {
     "id": "61-D",
-    "text": "Membrana plasmática, citoplasma, DNA e ribossomos."
+    "text": "Carioteca, DNA, nucléolo e nucleossomo."
    }
   ],
   "correctId": "61-A",
@@ -1596,19 +1596,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "62-A",
-    "text": "Realizar a fotossíntese."
+    "text": "Sintetizar ATP durante a respiração celular, na mitocôndria."
    },
    {
     "id": "62-B",
-    "text": "Realizar a digestão intracelular."
+    "text": "Digerir partículas e restos celulares em lisossomos do citoplasma."
    },
    {
     "id": "62-C",
-    "text": "Direcionar a síntese de proteínas por meio da produção de RNA mensageiro."
+    "text": "Produzir RNA mensageiro, que orienta a síntese de proteínas."
    },
    {
     "id": "62-D",
-    "text": "Realizar a respiração celular."
+    "text": "Empacotar e secretar proteínas no complexo golgiense da célula."
    }
   ],
   "correctId": "62-C",
@@ -1622,19 +1622,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "63-A",
-    "text": "Discos de proteínas chamadas histonas com o DNA enrolado ao redor delas."
+    "text": "DNA enrolado em discos de proteínas chamadas histonas."
    },
    {
     "id": "63-B",
-    "text": "Pequenas organelas responsáveis pela produção de ATP."
+    "text": "Filamentos de DNA sem proteínas, livres no nucleoplasma celular."
    },
    {
     "id": "63-C",
-    "text": "Poros que selecionam o que entra e sai do núcleo."
+    "text": "Cromossomos condensados, observáveis durante a divisão celular."
    },
    {
     "id": "63-D",
-    "text": "Filamentos de RNA produzidos no nucléolo."
+    "text": "Filamentos de RNA produzidos no nucléolo para os ribossomos."
    }
   ],
   "correctId": "63-A",
@@ -1648,19 +1648,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "64-A",
-    "text": "A eucromatina é geralmente mais acessível e transcrita (nucleossomos mais separados) e a heterocromatina é geralmente mais condensada e menos transcrita."
+    "text": "Eucromatina menos condensada e mais transcrita; heterocromatina mais condensada e menos transcrita."
    },
    {
     "id": "64-B",
-    "text": "A eucromatina fica no citoplasma e a heterocromatina fica no núcleo."
+    "text": "Eucromatina mais condensada e menos transcrita; heterocromatina menos condensada e mais transcrita."
    },
    {
     "id": "64-C",
-    "text": "São dois tipos de ribossomos encontrados na célula."
+    "text": "Eucromatina constitui os cromossomos sexuais; heterocromatina, os autossomos."
    },
    {
     "id": "64-D",
-    "text": "A eucromatina produz ATP e a heterocromatina produz glicose."
+    "text": "Eucromatina é DNA livre de histonas; heterocromatina é DNA ligado a histonas."
    }
   ],
   "correctId": "64-A",
@@ -1674,19 +1674,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "65-A",
-    "text": "23 cromossomos, todos sexuais."
+    "text": "23 cromossomos, sendo 22 autossomos e 1 sexual, sem pares homólogos."
    },
    {
     "id": "65-B",
-    "text": "46 cromossomos, sendo 45 autossomos e 1 sexual."
+    "text": "46 cromossomos, sendo 45 autossomos e 1 cromossomo sexual isolado."
    },
    {
     "id": "65-C",
-    "text": "46 cromossomos em 23 pares (22 pares de autossomos e 1 par sexual)."
+    "text": "46 cromossomos em 23 pares: 22 pares de autossomos e 1 par sexual."
    },
    {
     "id": "65-D",
-    "text": "23 pares, sendo dois pares sexuais e o restante autossomos."
+    "text": "46 cromossomos em 23 pares, sendo 21 pares de autossomos e 2 pares sexuais."
    }
   ],
   "correctId": "65-C",
@@ -1700,19 +1700,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "66-A",
-    "text": "Cromossomos idênticos localizados em células diferentes."
+    "text": "Cópias idênticas formadas após a duplicação do mesmo cromossomo."
    },
    {
     "id": "66-B",
-    "text": "Pares com mesmo tamanho, mesma forma e genes equivalentes, um de origem paterna e um materna."
+    "text": "Pares de mesmo tamanho, forma e genes, um paterno e outro materno."
    },
    {
     "id": "66-C",
-    "text": "Cromossomos sem genes, formados apenas por histonas."
+    "text": "Cromossomos de tamanhos distintos, com genes diferentes entre si."
    },
    {
     "id": "66-D",
-    "text": "Cromossomos encontrados apenas nos gametas."
+    "text": "Cromossomos haploides dos gametas, sem par correspondente na célula."
    }
   ],
   "correctId": "66-B",
@@ -1726,7 +1726,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "67-A",
-    "text": "Uma organela que produz proteínas."
+    "text": "Organela citoplasmática responsável pela síntese de proteínas."
    },
    {
     "id": "67-B",
@@ -1734,11 +1734,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "67-C",
-    "text": "Um tipo de membrana nuclear."
+    "text": "Conjunto de cromossomos com número, forma e tamanho típicos da espécie."
    },
    {
     "id": "67-D",
-    "text": "Uma proteína que forma os nucleossomos."
+    "text": "Proteína que organiza o DNA nos nucleossomos da cromatina."
    }
   ],
   "correctId": "67-B",
@@ -1756,15 +1756,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "68-B",
-    "text": "Éxons ficam no núcleo e íntrons ficam na mitocôndria."
+    "text": "Éxons são regiões não codificantes e íntrons são as regiões que codificam proteínas."
    },
    {
     "id": "68-C",
-    "text": "São dois tipos de histonas que formam a cromatina."
+    "text": "Éxons correspondem à eucromatina ativa; íntrons, à heterocromatina inativa."
    },
    {
     "id": "68-D",
-    "text": "Íntrons codificam proteínas e éxons não codificam nada."
+    "text": "Éxons são genes dos cromossomos sexuais; íntrons são genes dos autossomos."
    }
   ],
   "correctId": "68-A",
@@ -1778,19 +1778,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "69-A",
-    "text": "A somática tem metade dos cromossomos e o gameta tem o dobro."
+    "text": "A célula somática tem metade dos cromossomos (n); o gameta tem o dobro (2n)."
    },
    {
     "id": "69-B",
-    "text": "A somática divide-se por meiose e o gameta por mitose."
+    "text": "A célula somática surge por meiose; o gameta se multiplica por mitose."
    },
    {
     "id": "69-C",
-    "text": "A somática forma gametas; a germinativa mantém o organismo."
+    "text": "A célula somática forma gametas; a germinativa mantém as funções do corpo."
    },
    {
     "id": "69-D",
-    "text": "A somática tem o número completo (2n) e garante o funcionamento do organismo; o gameta tem metade (n)."
+    "text": "A somática é diploide (2n) e mantém o organismo; o gameta é haploide (n)."
    }
   ],
   "correctId": "69-D",
@@ -1804,19 +1804,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "70-A",
-    "text": "A quantidade total de DNA em metros dentro de uma célula."
+    "text": "Soma dos genes presentes no genoma completo de uma espécie."
    },
    {
     "id": "70-B",
-    "text": "O conjunto de cromossomos de uma célula, com número, forma e tamanho característicos da espécie."
+    "text": "Conjunto de cromossomos com número, forma e tamanho típicos da espécie."
    },
    {
     "id": "70-C",
-    "text": "O líquido gelatinoso que preenche o núcleo."
+    "text": "Líquido gelatinoso que preenche o núcleo e abriga a cromatina."
    },
    {
     "id": "70-D",
-    "text": "A velocidade com que a célula se divide."
+    "text": "Estrutura única de DNA e histonas observada na divisão celular."
    }
   ],
   "correctId": "70-B",
@@ -1830,19 +1830,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "71-A",
-    "text": "Ela é cortada pela metade em G1 e restaurada em G2."
+    "text": "Diminui pela metade em G1 e é duplicada novamente ao fim de G2."
    },
    {
     "id": "71-B",
-    "text": "Ela permanece a mesma durante toda a interfase."
+    "text": "Permanece inalterada durante G1, a fase S e G2 da interfase."
    },
    {
     "id": "71-C",
-    "text": "Em G1 a célula tem metade do DNA; após a fase S (duplicação), em G2 ela tem o dobro."
+    "text": "Após a duplicação na fase S, em G2 há o dobro do presente em G1."
    },
    {
     "id": "71-D",
-    "text": "Ela dobra em G1 e volta ao normal em G2."
+    "text": "Dobra durante G1, no crescimento, e volta ao normal em G2."
    }
   ],
   "correctId": "71-C",
@@ -1856,19 +1856,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "72-A",
-    "text": "O nucléolo e a carioteca."
+    "text": "O nucléolo e a carioteca durante a divisão celular."
    },
    {
     "id": "72-B",
-    "text": "Os centríolos."
+    "text": "Os centríolos do centrossomo, duplicados na fase S em células animais."
    },
    {
     "id": "72-C",
-    "text": "Os ribossomos e os lisossomos."
+    "text": "Os ribossomos e os lisossomos presentes no citoplasma."
    },
    {
     "id": "72-D",
-    "text": "A membrana plasmática."
+    "text": "A membrana plasmática durante o crescimento celular."
    }
   ],
   "correctId": "72-B",
@@ -1878,27 +1878,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q73",
   "category": "Interfase",
   "subcategory": "Ciclo celular",
-  "question": "Qual das atividades abaixo ocorre principalmente durante a interfase?",
+  "question": "Durante a interfase, o que muda na quantidade de DNA entre o fim da fase S e o fim da G2?",
   "options": [
    {
     "id": "73-A",
-    "text": "Produção de RNA, proteínas, organelas e ATP, com aumento do volume celular."
+    "text": "O DNA é duplicado outra vez na G2, dobrando de novo em relação ao fim da S."
    },
    {
     "id": "73-B",
-    "text": "Separação das cromátides-irmãs."
+    "text": "A quantidade duplicada na S é mantida, enquanto a célula checa a duplicação na G2."
    },
    {
     "id": "73-C",
-    "text": "Formação de quatro células haploides."
+    "text": "O DNA volta à metade na G2, separando as cromátides-irmãs antes da mitose."
    },
    {
     "id": "73-D",
-    "text": "União dos gametas na fecundação."
+    "text": "O DNA desaparece na G2 e é reconstruído a partir das histonas na divisão."
    }
   ],
-  "correctId": "73-A",
-  "explanation": "Na interfase a célula produz RNA, proteínas, organelas e ATP, além de aumentar de volume."
+  "correctId": "73-B",
+  "explanation": "A duplicação ocorre na fase S; na G2 a célula continua crescendo, produz moléculas e confere se a duplicação foi concluída corretamente, sem duplicar o DNA outra vez."
  },
  {
   "id": "q74",
@@ -1908,19 +1908,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "74-A",
-    "text": "A célula se divide mesmo assim, sem problema."
+    "text": "A célula ignora o erro e entra em mitose, transmitindo o dano às filhas."
    },
    {
     "id": "74-B",
-    "text": "A célula volta para G1 e perde todo o DNA."
+    "text": "A célula volta a G1, repete a duplicação na fase S e só então se divide."
    },
    {
     "id": "74-C",
-    "text": "Ocorre a apoptose (morte programada da célula), para o dano não passar às gerações seguintes."
+    "text": "Ocorre apoptose, morte programada que evita transmitir o dano às filhas."
    },
    {
     "id": "74-D",
-    "text": "A célula vira um gameta haploide."
+    "text": "A célula completa a meiose e gera gametas haploides com DNA danificado."
    }
   ],
   "correctId": "74-C",
@@ -1934,19 +1934,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "75-A",
-    "text": "A formação de um tumor (multiplicação descontrolada de células)."
+    "text": "Multiplicação descontrolada das células, formando um tumor."
    },
    {
     "id": "75-B",
-    "text": "A célula para de produzir ATP definitivamente."
+    "text": "Morte programada das células do tecido afetado pela lesão."
    },
    {
     "id": "75-C",
-    "text": "A célula perde o núcleo e vira um gameta."
+    "text": "Interrupção do ciclo celular, sem formação de novas células-filhas."
    },
    {
     "id": "75-D",
-    "text": "A célula realiza fotossíntese."
+    "text": "Produção excessiva de gametas haploides no organismo afetado."
    }
   ],
   "correctId": "75-A",
@@ -1956,27 +1956,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q76",
   "category": "Interfase",
   "subcategory": "Ciclo celular",
-  "question": "Qual etapa ocupa a maior parte do ciclo celular?",
+  "question": "Uma cultura de células em divisão ativa passa a maior parte do tempo em que etapa do ciclo celular?",
   "options": [
    {
     "id": "76-A",
-    "text": "A meiose."
+    "text": "Na divisão, separando cromátides e reformando núcleos a cada ciclo."
    },
    {
     "id": "76-B",
-    "text": "A interfase."
+    "text": "Na interfase, crescendo, produzindo moléculas e duplicando o DNA."
    },
    {
     "id": "76-C",
-    "text": "A citocinese."
+    "text": "Na citocinese, dividindo o citoplasma entre as células-filhas."
    },
    {
     "id": "76-D",
-    "text": "A telófase."
+    "text": "Na meiose, reduzindo os cromossomos para formar gametas."
    }
   ],
   "correctId": "76-B",
-  "explanation": "A interfase é a fase mais longa do ciclo celular (os slides indicam cerca de 90% do ciclo), pois nela a célula realiza suas atividades e se prepara para dividir."
+  "explanation": "Mesmo em células que se dividem ativamente, a maior parte do ciclo é a interfase (G1, S e G2), período de crescimento, produção e preparação; a divisão propriamente dita é a etapa mais curta."
  },
  {
   "id": "q77",
@@ -2012,19 +2012,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "78-A",
-    "text": "Eles se afastam para polos opostos e iniciam a formação das fibras do fuso."
+    "text": "Afastam-se para polos opostos, formando as fibras do fuso."
    },
    {
     "id": "78-B",
-    "text": "Eles desaparecem e são formados de novo na telófase."
+    "text": "Desaparecem na prófase e são reconstruídos ao fim da telófase."
    },
    {
     "id": "78-C",
-    "text": "Eles se fundem ao centrômero dos cromossomos."
+    "text": "Ligam-se ao centrômero e arrastam cromátides à placa equatorial."
    },
    {
     "id": "78-D",
-    "text": "Eles produzem gametas haploides."
+    "text": "Duplicam-se na prófase, originando células-filhas haploides."
    }
   ],
   "correctId": "78-A",
@@ -2038,19 +2038,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "79-A",
-    "text": "Porque nela o DNA se duplica pela segunda vez."
+    "text": "Duplicação recente do DNA alonga e torna cromossomos mais visíveis."
    },
    {
     "id": "79-B",
-    "text": "Porque nela os cromossomos atingem o maior grau de condensação, ficando mais visíveis."
+    "text": "Cromossomos atingem condensação máxima e ficam bem visíveis."
    },
    {
     "id": "79-C",
-    "text": "Porque nela as cromátides-irmãs se separam."
+    "text": "Cromátides-irmãs separadas ocupam polos opostos da célula."
    },
    {
     "id": "79-D",
-    "text": "Porque nela a carioteca se refaz."
+    "text": "Carioteca se refaz ao redor dos conjuntos cromossômicos separados."
    }
   ],
   "correctId": "79-B",
@@ -2064,19 +2064,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "80-A",
-    "text": "Para duplicar o DNA mais rapidamente."
+    "text": "Acelera a duplicação do DNA durante a fase S da interfase."
    },
    {
     "id": "80-B",
-    "text": "Para impedir a formação das fibras do fuso mitótico, travando as células em metáfase."
+    "text": "Impede a formação do fuso, travando as células em metáfase."
    },
    {
     "id": "80-C",
-    "text": "Para separar os cromossomos homólogos."
+    "text": "Separa cromossomos homólogos durante a anáfase da meiose I."
    },
    {
     "id": "80-D",
-    "text": "Para aumentar a velocidade da meiose."
+    "text": "Acelera a divisão celular, obtendo metáfases mais rapidamente."
    }
   ],
   "correctId": "80-B",
@@ -2094,15 +2094,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "81-B",
-    "text": "Uma única divisão, que reduz o número de cromossomos pela metade."
+    "text": "Duas divisões: a meiose I é equacional e a meiose II é reducional, como na mitose."
    },
    {
     "id": "81-C",
-    "text": "Duas divisões, ambas reducional."
+    "text": "Uma divisão reducional que reduz pela metade e já produz os gametas haploides."
    },
    {
     "id": "81-D",
-    "text": "Três divisões: G1, S e G2."
+    "text": "Duas divisões, com redução de cromossomos pela metade ocorrendo nas duas."
    }
   ],
   "correctId": "81-A",
@@ -2116,7 +2116,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "82-A",
-    "text": "Para economizar energia durante a divisão."
+    "text": "Para formar gametas diploides, que fecundam o óvulo e restauram o número haploide no zigoto da espécie."
    },
    {
     "id": "82-B",
@@ -2124,15 +2124,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "82-C",
-    "text": "Para produzir células sem DNA."
+    "text": "Para permitir a troca de segmentos entre homólogos, garantindo variabilidade genética nos gametas formados."
    },
    {
     "id": "82-D",
-    "text": "Para evitar a citocinese."
+    "text": "Para que a meiose II também reduza o número pela metade, formando células haploides a partir das já haploides."
    }
   ],
   "correctId": "82-B",
-  "explanation": "A redução garante que, após a fecundação, o zigoto recupere o número diploide típico da espécie."
+  "explanation": "A meiose I é reducional: a fecundação soma dois genomas haploides e restaura o número diploide típico da espécie. A troca de segmentos garante variabilidade, mas não explica a redução numérica; a meiose II é equacional."
  },
  {
   "id": "q83",
@@ -2142,23 +2142,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "83-A",
-    "text": "Os cromossomos homólogos se alinham na placa metafásica como bivalentes (pares), prontos para se separar na anáfase I."
+    "text": "As cromátides-irmãs de cada cromossomo se alinham uma a uma, individualmente, na região central da célula."
    },
    {
     "id": "83-B",
-    "text": "As cromátides-irmãs se alinham uma a uma no centro."
+    "text": "Os centrômeros se dividem e as cromátides-irmãs migram, separadas, para polos opostos da célula."
    },
    {
     "id": "83-C",
-    "text": "Ocorre a separação das cromátides-irmãs."
+    "text": "Os núcleos-filhos se recompõem ao redor dos conjuntos cromossômicos já separados em cada polo."
    },
    {
     "id": "83-D",
-    "text": "Os núcleos-filhos se recompõem."
+    "text": "Os cromossomos homólogos se alinham na placa metafásica em pares, prontos para se separar na anáfase I."
    }
   ],
-  "correctId": "83-A",
-  "explanation": "Na metáfase I, os pares de homólogos (bivalentes) se orientam na placa metafásica. Os quiasmas, da prófase I, mantêm os homólogos pareados até a anáfase I."
+  "correctId": "83-D",
+  "explanation": "Na metáfase I, os cromossomos homólogos se posicionam em pares, unidos pelos quiasmas, na placa metafásica. Na metáfase da mitose, os cromossomos duplicados se alinham individualmente; a divisão dos centrômeros ocorre na anáfase."
  },
  {
   "id": "q84",
@@ -2168,23 +2168,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "84-A",
-    "text": "As cromátides-irmãs de cada cromossomo."
+    "text": "Os cromossomos homólogos inteiros, ainda duplicados, migram um para cada polo da célula."
    },
    {
     "id": "84-B",
-    "text": "Os cromossomos homólogos (o cromossomo duplicado inteiro migra para cada polo)."
+    "text": "As cromátides-irmãs de cada cromossomo duplicado, como ocorre na anáfase da mitose e da meiose II."
    },
    {
     "id": "84-C",
-    "text": "Os centríolos da célula."
+    "text": "Os homólogos se separam já como cromossomos simples, sem as cromátides-irmãs ligadas."
    },
    {
     "id": "84-D",
-    "text": "As duas células-filhas na citocinese."
+    "text": "Os homólogos pareados trocam segmentos de DNA nos quiasmas durante a separação."
    }
   ],
-  "correctId": "84-B",
-  "explanation": "Na anáfase I migram os cromossomos homólogos inteiros (ainda duplicados), não as cromátides-irmãs."
+  "correctId": "84-A",
+  "explanation": "Na anáfase I migram os cromossomos homólogos inteiros, ainda com duas cromátides-irmãs. As cromátides-irmãs só se separam na anáfase II, e a troca nos quiasmas ocorre na prófase I."
  },
  {
   "id": "q85",
@@ -2194,19 +2194,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "85-A",
-    "text": "Uma célula diploide com cromossomos simples."
+    "text": "Uma célula diploide, com cromossomos simples, como a célula-mãe inicial."
    },
    {
     "id": "85-B",
-    "text": "Quatro células haploides com cromossomos simples."
+    "text": "Quatro células haploides já com cromossomos simples, prontas como gametas."
    },
    {
     "id": "85-C",
-    "text": "Duas células haploides, mas com cromossomos duplicados."
+    "text": "Duas células haploides, mas cada cromossomo ainda com duas cromátides-irmãs."
    },
    {
     "id": "85-D",
-    "text": "Duas células sem carioteca."
+    "text": "Duas células diploides com cromossomos duplicados, semelhantes às da mitose."
    }
   ],
   "correctId": "85-C",
@@ -2216,27 +2216,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q86",
   "category": "Mitose e meiose",
   "subcategory": "Divisão celular",
-  "question": "O que caracteriza a prófase I e por que ela é considerada a fase mais longa da meiose?",
+  "question": "O que caracteriza a prófase I da meiose, considerada a fase mais longa dessa divisão?",
   "options": [
    {
     "id": "86-A",
-    "text": "Os homólogos se pareiam, o nucléolo e a carioteca desaparecem e pode ocorrer o crossing-over."
+    "text": "Os centrômeros se dividem e as cromátides-irmãs migram para polos opostos da célula."
    },
    {
     "id": "86-B",
-    "text": "As cromátides-irmãs se separam imediatamente."
+    "text": "Os homólogos se alinham em pares na placa metafásica, com máximo grau de espiralização dos cromossomos."
    },
    {
     "id": "86-C",
-    "text": "O DNA é duplicado nessa fase."
+    "text": "Os homólogos se pareiam, o nucléolo e a carioteca desaparecem e pode ocorrer o crossing-over."
    },
    {
     "id": "86-D",
-    "text": "Forma-se o zigoto por fecundação."
+    "text": "A carioteca e o nucléolo se reconstruem e a citocinese forma duas células haploides duplicadas."
    }
   ],
-  "correctId": "86-A",
-  "explanation": "Na prófase I ocorre o pareamento dos homólogos e o crossing-over; é a etapa mais longa e trabalhosa da meiose."
+  "correctId": "86-C",
+  "explanation": "Na prófase I há pareamento dos homólogos, desaparecimento do nucléolo e da carioteca, espiralização e crossing-over; a aula indica essa fase como a mais longa da meiose."
  },
  {
   "id": "q87",
@@ -2246,7 +2246,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "87-A",
-    "text": "Os cromossomos homólogos se separam."
+    "text": "Os cromossomos homólogos inteiros migram para polos opostos, ainda com cromátides-irmãs unidas."
    },
    {
     "id": "87-B",
@@ -2254,11 +2254,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "87-C",
-    "text": "Ocorre o crossing-over entre homólogos."
+    "text": "Os homólogos pareados trocam segmentos de DNA nos quiasmas, durante o pareamento cromossômico."
    },
    {
     "id": "87-D",
-    "text": "O DNA é duplicado pela segunda vez."
+    "text": "O DNA é duplicado novamente, para que cada célula formada receba cromátides-irmãs novas."
    }
   ],
   "correctId": "87-B",
@@ -2276,15 +2276,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "88-B",
-    "text": "Organelas que produzem ATP na mitocôndria."
+    "text": "Pontos onde o centrômero mantém as cromátides-irmãs unidas até a separação na anáfase."
    },
    {
     "id": "88-C",
-    "text": "Espaços entre a carioteca e o núcleo."
+    "text": "Pontos onde as fibras do fuso se ligam aos cromossomos para puxá-los aos polos na divisão."
    },
    {
     "id": "88-D",
-    "text": "Células germinativas imaturas."
+    "text": "Pontos onde os homólogos se separam definitivamente antes da metáfase I começar."
    }
   ],
   "correctId": "88-A",
@@ -2298,23 +2298,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "89-A",
-    "text": "Multiplicação, crescimento, maturação e diferenciação, ocorrendo no testículo."
+    "text": "Multiplicação no ovário, com liberação do gameta na ovulação."
    },
    {
     "id": "89-B",
-    "text": "Apenas diferenciação, ocorrendo no ovário."
+    "text": "Crescimento, maturação e diferenciação no testículo, intensos após a puberdade."
    },
    {
     "id": "89-C",
-    "text": "Crescimento e maturação, encerrando-se na ovulação."
+    "text": "Multiplicação no testículo, com liberação do gameta na ovulação."
    },
    {
     "id": "89-D",
-    "text": "Segmentação, gastrulação e organogênese."
+    "text": "Crescimento e maturação no testículo, sem diferenciação do gameta masculino."
    }
   ],
-  "correctId": "89-A",
-  "explanation": "Na espermatogênese (testículo) ocorrem multiplicação, crescimento, maturação e diferenciação, intensa após a puberdade."
+  "correctId": "89-B",
+  "explanation": "A espermatogênese ocorre no testículo: após a puberdade torna-se intensa, com crescimento, maturação e diferenciação dos gametas masculinos; a liberação na ovulação é da ovogênese, no ovário."
  },
  {
   "id": "q90",
@@ -2324,7 +2324,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "90-A",
-    "text": "Ocorre no testículo e termina na diferenciação."
+    "text": "Tem multiplicação no testículo, crescimento e maturação, com diferenciação contínua após a puberdade."
    },
    {
     "id": "90-B",
@@ -2332,11 +2332,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "90-C",
-    "text": "Produz quatro gametas férteis por meiose."
+    "text": "Cada meiose produz quatro gametas férteis de tamanhos semelhantes, como na espermatogênese."
    },
    {
     "id": "90-D",
-    "text": "Começa apenas depois da fecundação."
+    "text": "As mitoses continuam na vida adulta, formando novas ovogônias a cada ciclo menstrual."
    }
   ],
   "correctId": "90-B",
@@ -2346,27 +2346,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q91",
   "category": "Metabolismo energético",
   "subcategory": "Respiração celular",
-  "question": "O que é metabolismo e como se dividem anabolismo e catabolismo?",
+  "question": "Como se definem metabolismo, anabolismo e catabolismo, com seus exemplos da aula?",
   "options": [
    {
     "id": "91-A",
-    "text": "Metabolismo é o conjunto de reações químicas do organismo; catabolismo quebra moléculas liberando energia e anabolismo constrói moléculas consumindo energia."
+    "text": "Metabolismo é o conjunto de reações químicas do organismo; anabolismo quebra moléculas liberando energia (digestão) e catabolismo constrói moléculas consumindo energia (síntese de proteínas)."
    },
    {
     "id": "91-B",
-    "text": "Metabolismo é apenas a respiração; anabolismo e catabolismo são a mesma coisa."
+    "text": "Metabolismo é o conjunto de reações da respiração aeróbica; catabolismo quebra moléculas liberando energia e anabolismo constrói moléculas consumindo energia nas mitocôndrias."
    },
    {
     "id": "91-C",
-    "text": "Anabolismo quebra moléculas e catabolismo constrói moléculas."
+    "text": "Metabolismo é o conjunto de reações químicas do organismo; catabolismo quebra moléculas liberando energia (síntese de proteínas) e anabolismo constrói moléculas consumindo energia (digestão)."
    },
    {
     "id": "91-D",
-    "text": "Metabolismo é a divisão celular; catabolismo produz novas células."
+    "text": "Metabolismo é o conjunto de reações químicas do organismo; catabolismo quebra moléculas liberando energia (digestão) e anabolismo constrói moléculas consumindo energia (síntese de proteínas)."
    }
   ],
-  "correctId": "91-A",
-  "explanation": "Catabolismo quebra moléculas e libera energia (ex.: digestão); anabolismo constrói moléculas gastando energia (ex.: síntese de proteínas)."
+  "correctId": "91-D",
+  "explanation": "Metabolismo é o conjunto de reações químicas do organismo. Catabolismo quebra moléculas e libera energia, como na digestão; anabolismo constrói moléculas consumindo energia, como na síntese de proteínas."
  },
  {
   "id": "q92",
@@ -2376,23 +2376,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "92-A",
-    "text": "É o intermediário que liga catabolismo e anabolismo, armazenando e liberando energia utilizável."
+    "text": "É o intermediário que liga catabolismo e anabolismo, guardando e liberando a energia das reações."
    },
    {
     "id": "92-B",
-    "text": "É o fragmento de DNA que comanda a divisão celular."
+    "text": "É a molécula onde a energia fica guardada por longo prazo, como reserva, sem uso imediato na célula."
    },
    {
     "id": "92-C",
-    "text": "É uma enzima que quebra a glicose no núcleo."
+    "text": "É produzido somente no catabolismo e nunca consumido no anabolismo, acumulando-se na célula."
    },
    {
     "id": "92-D",
-    "text": "É o pigmento responsável pela fotossíntese."
+    "text": "É o aceptor final de elétrons na cadeia respiratória, recebendo os elétrons no lugar do oxigênio."
    }
   ],
   "correctId": "92-A",
-  "explanation": "O ATP é o intermediário energético: guarda a energia do catabolismo e a entrega ao anabolismo (ATP ↔ ADP + Pi)."
+  "explanation": "O ATP é o intermediário energético entre catabolismo e anabolismo: guarda a energia liberada nas quebras e a entrega às construções, no ciclo ATP ↔ ADP + Pi."
  },
  {
   "id": "q93",
@@ -2402,75 +2402,75 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "93-A",
-    "text": "Glicólise (citosol), formação de acetil-CoA (matriz), ciclo de Krebs (matriz) e cadeia respiratória (cristas da mitocôndria)."
+    "text": "Glicólise (matriz mitocondrial), formação de acetil-CoA (citosol), ciclo de Krebs (cristas mitocondriais) e cadeia respiratória (matriz mitocondrial)."
    },
    {
     "id": "93-B",
-    "text": "Todas ocorrem no núcleo celular."
+    "text": "Glicólise (citosol), formação de acetil-CoA (cristas mitocondriais), ciclo de Krebs (citosol) e cadeia respiratória (matriz mitocondrial)."
    },
    {
     "id": "93-C",
-    "text": "Ciclo de Krebs no citosol e glicólise nas cristas."
+    "text": "Glicólise (citosol), formação de acetil-CoA (matriz mitocondrial), ciclo de Krebs (matriz mitocondrial) e cadeia respiratória (cristas da mitocôndria)."
    },
    {
     "id": "93-D",
-    "text": "Apenas glicólise e cadeia respiratória, ambas no cloroplasto."
+    "text": "Glicólise (cristas mitocondriais), formação de acetil-CoA (matriz mitocondrial), ciclo de Krebs (citosol) e cadeia respiratória (matriz mitocondrial)."
    }
   ],
-  "correctId": "93-A",
-  "explanation": "Glicólise no citosol; acetil-CoA e ciclo de Krebs na matriz mitocondrial; cadeia respiratória nas cristas."
+  "correctId": "93-C",
+  "explanation": "Glicólise no citosol; formação de acetil-CoA e ciclo de Krebs na matriz mitocondrial; cadeia respiratória nas cristas mitocondriais."
  },
  {
   "id": "q94",
   "category": "Metabolismo energético",
   "subcategory": "Respiração celular",
-  "question": "Qual é o balanço de ATP da oxidação completa de uma molécula de glicose (38 ATPs no material da aula)?",
+  "question": "No modelo apresentado na aula, qual é o balanço de ATP por etapa na oxidação completa de uma glicose?",
   "options": [
    {
     "id": "94-A",
-    "text": "Glicólise: 2 ATPs líquidos; ciclo de Krebs: 2 ATPs; cadeia transportadora: cerca de 26 a 28 ATPs; total aproximado de 30 a 32 ATPs (modelos didáticos antigos citavam 38)."
+    "text": "Glicólise: 34 ATPs; ciclo de Krebs: 2 ATPs; cadeia transportadora: 2 ATPs; total de 38 ATPs."
    },
    {
     "id": "94-B",
-    "text": "Glicólise: 34 ATPs; ciclo de Krebs: 2 ATPs; total 36 ATPs."
+    "text": "Glicólise: 2 ATPs; ciclo de Krebs: 34 ATPs; cadeia transportadora: 2 ATPs; total de 38 ATPs."
    },
    {
     "id": "94-C",
-    "text": "Apenas 2 ATPs, como na fermentação."
+    "text": "Glicólise: 2 ATPs; ciclo de Krebs: 0 ATPs; cadeia transportadora: 0 ATPs; total de 2 ATPs."
    },
    {
     "id": "94-D",
-    "text": "100 ATPs por glicose."
+    "text": "Glicólise: 2 ATPs; ciclo de Krebs: 2 ATPs; cadeia transportadora: 34 ATPs; total de 38 ATPs."
    }
   ],
-  "correctId": "94-A",
-  "explanation": "Pelas contas atuais, a glicose rende cerca de 30 a 32 ATPs (glicólise 2 líquidos, ciclo de Krebs 2 e cadeia transportadora 26–28, conforme a lançadeira de NADH). O valor clássico de 38 ATPs era teórico e hoje é considerado superestimado."
+  "correctId": "94-D",
+  "explanation": "No modelo da aula: glicólise 2 ATPs, ciclo de Krebs 2 ATPs e cadeia transportadora 34 ATPs, totalizando 38 ATPs por glicose. Estimativas atuais são menores (cerca de 30-32 ATPs), mas o gabarito segue o modelo ensinado na aula."
  },
  {
   "id": "q95",
   "category": "Metabolismo energético",
   "subcategory": "Respiração celular",
-  "question": "Além de ATP, o que mais a respiração celular fornece para a célula?",
+  "question": "Além do ATP, o que a respiração aeróbica fornece como matéria-prima para a construção de outras moléculas?",
   "options": [
    {
     "id": "95-A",
-    "text": "Esqueletos de carbono, utilizados na biossíntese de outras moléculas."
+    "text": "Oxigênio, consumido como aceptor final de elétrons na cadeia respiratória mitocondrial durante a respiração."
    },
    {
     "id": "95-B",
-    "text": "Novos cromossomos para a divisão celular."
+    "text": "Esqueletos de carbono, utilizados na biossíntese de outras moléculas da célula durante a respiração."
    },
    {
     "id": "95-C",
-    "text": "Luz solar para a fotossíntese."
+    "text": "Glicose, quebrada na glicólise no citosol para liberar energia nas etapas seguintes da respiração."
    },
    {
     "id": "95-D",
-    "text": "Anticorpos contra vírus."
+    "text": "Lactato, formado a partir do piruvato quando falta oxigênio, na fermentação das células musculares."
    }
   ],
-  "correctId": "95-A",
-  "explanation": "A respiração produz ATP e esqueletos de carbono, matérias-primas para construir outras moléculas da célula."
+  "correctId": "95-B",
+  "explanation": "A respiração celular produz ATP e esqueletos de carbono, requeridos para a biossíntese de outras moléculas da célula. Oxigênio e glicose são consumidos no processo, e o lactato é produto da fermentação."
  },
  {
   "id": "q96",
@@ -2484,15 +2484,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "96-B",
-    "text": "Para fazer fotossíntese no escuro."
+    "text": "Para continuar a cadeia respiratória usando o oxigênio ainda presente nas mitocôndrias da célula."
    },
    {
     "id": "96-C",
-    "text": "Para duplicar o DNA mais rápido."
+    "text": "Para transformar o piruvato novamente em glicose, que será oxidada depois, quando o oxigênio voltar."
    },
    {
     "id": "96-D",
-    "text": "Para parar completamente a produção de energia."
+    "text": "Para produzir ATP no ciclo de Krebs e na cadeia transportadora, mesmo sem oxigênio disponível."
    }
   ],
   "correctId": "96-A",
@@ -2502,27 +2502,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q97",
   "category": "Metabolismo energético",
   "subcategory": "Fermentação",
-  "question": "Compare o balanço energético da fermentação com o da respiração aeróbica.",
+  "question": "No modelo apresentado na aula, compare o balanço energético da fermentação com o da respiração aeróbica por glicose.",
   "options": [
    {
     "id": "97-A",
-    "text": "Fermentação: 38 ATPs; respiração: 2 ATPs."
+    "text": "Fermentação: 2 ATPs por glicose; respiração aeróbica: 38 ATPs por glicose no modelo da aula."
    },
    {
     "id": "97-B",
-    "text": "Ambos produzem exatamente a mesma quantidade de ATP."
+    "text": "Fermentação: 38 ATPs por glicose; respiração aeróbica: 2 ATPs por glicose, somente da glicólise."
    },
    {
     "id": "97-C",
-    "text": "Fermentação: 2 ATPs; respiração aeróbica: cerca de 30 ATPs."
+    "text": "Ambos: 2 ATPs por glicose, apenas da glicólise, sem ciclo de Krebs nem cadeia respiratória."
    },
    {
     "id": "97-D",
-    "text": "Fermentação produz mais ATP porque libera mais energia da glicose."
+    "text": "Ambos: 38 ATPs por glicose, da glicólise, do ciclo de Krebs e da cadeia transportadora."
    }
   ],
-  "correctId": "97-C",
-  "explanation": "A fermentação rende só 2 ATPs (apenas a glicólise), muito menos que os cerca de 30 ATPs da respiração aeróbica completa (modelos antigos citavam 38)."
+  "correctId": "97-A",
+  "explanation": "No modelo da aula, a fermentação rende 2 ATPs (apenas a glicólise) e a respiração aeróbica completa rende 38 ATPs. Estimativas atuais da respiração são menores (cerca de 30-32 ATPs), mas a comparação aqui segue o modelo ensinado."
  },
  {
   "id": "q98",
@@ -2532,23 +2532,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "98-A",
-    "text": "O sabor azedo das coalhadas e dos iogurtes (acúmulo de ácido lático) e a fadiga muscular em exercícios intensos com baixa oferta de oxigênio."
+    "text": "A produção de vinho e cerveja por leveduras, com etanol e gás carbônico, e o crescimento da massa do pão pela fermentação alcoólica."
    },
    {
     "id": "98-B",
-    "text": "A produção de vinho e a formação de pão."
+    "text": "O sabor azedo das coalhadas e dos iogurtes, com acúmulo de ácido lático, e a produção de etanol pelas leveduras na cerveja."
    },
    {
     "id": "98-C",
-    "text": "A fotossíntese das algas e a respiração das plantas."
+    "text": "O sabor azedo das coalhadas e dos iogurtes, com acúmulo de ácido lático, e a câimbra por demanda de energia com carência de oxigênio."
    },
    {
     "id": "98-D",
-    "text": "A fabricação de cerveja e a liberação de oxigênio."
+    "text": "O acúmulo de etanol nos músculos durante exercícios intensos e a produção de lactato pelas leveduras na fabricação de cerveja."
    }
   ],
-  "correctId": "98-A",
-  "explanation": "O ácido lático dá o sabor azedo a iogurtes e coalhadas. No músculo, em esforço intenso com pouca oferta de oxigênio, a célula recorre à fermentação lática — o lactato não é a causa direta da câimbra, que é multifatorial."
+  "correctId": "98-C",
+  "explanation": "O sabor azedo de iogurtes e coalhadas deve-se ao acúmulo de ácido lático; a câimbra associa-se à demanda de energia com carência de oxigênio no músculo, quando a célula recorre à fermentação lática."
  },
  {
   "id": "q99",
@@ -2562,15 +2562,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "99-B",
-    "text": "Lactato e grandes quantidades de oxigênio."
+    "text": "2 moléculas de lactato, 2 de CO2 e cerca de 30 ATPs, como na respiração aeróbica completa."
    },
    {
     "id": "99-C",
-    "text": "38 ATPs e água, como na respiração."
+    "text": "Água, gás carbônico e cerca de 30 ATPs, ao final do ciclo de Krebs e da cadeia respiratória."
    },
    {
     "id": "99-D",
-    "text": "Glicose a partir de CO2 e luz."
+    "text": "Glicose e oxigênio, produzidos a partir de gás carbônico e água com energia luminosa."
    }
   ],
   "correctId": "99-A",
@@ -2584,23 +2584,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "100-A",
-    "text": "Apenas os animais."
+    "text": "Plantas, algas eucariontes e leveduras fermentadoras que produzem etanol e gás carbônico."
    },
    {
     "id": "100-B",
-    "text": "Plantas, algas eucariontes e cianobactérias (e casos especiais como a lesma Elysia chlorotica)."
+    "text": "Plantas, cianobactérias e arqueas metanogênicas que vivem em ambientes extremos sem luz."
    },
    {
     "id": "100-C",
-    "text": "Todos os fungos e bactérias."
+    "text": "Algas eucariontes, cianobactérias e fungos decompositores que vivem no solo e na matéria orgânica."
    },
    {
     "id": "100-D",
-    "text": "Exclusivamente as bactérias sem clorofila."
+    "text": "Plantas, algas eucariontes e cianobactérias fotossintetizantes que produzem glicose e oxigênio."
    }
   ],
-  "correctId": "100-B",
-  "explanation": "Fotossintetizam plantas, algas eucariontes e cianobactérias; a lesma Elysia chlorotica é a exceção que rouba cloroplastos de algas."
+  "correctId": "100-D",
+  "explanation": "Segundo a aula, realizam fotossíntese as plantas, as algas eucariontes e as cianobactérias."
  },
  {
   "id": "q101",
@@ -2610,7 +2610,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "101-A",
-    "text": "São processos independentes, sem nenhuma relação."
+    "text": "São processos independentes, que ocorrem em organelas e horários diferentes, sem troca de substâncias entre eles."
    },
    {
     "id": "101-B",
@@ -2618,15 +2618,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "101-C",
-    "text": "A fotossíntese consome o oxigênio produzido pela respiração."
+    "text": "A fotossíntese consome glicose e oxigênio, liberando gás carbônico e água, enquanto a respiração produz glicose e oxigênio."
    },
    {
     "id": "101-D",
-    "text": "A respiração produz clorofila para a fotossíntese."
+    "text": "A fotossíntese ocorre na mitocôndria e a respiração no cloroplasto, trocando glicose e oxigênio entre si."
    }
   ],
   "correctId": "101-B",
-  "explanation": "Fotossíntese e respiração são complementares: uma produz o que a outra consome (glicose/O2 × CO2/água)."
+  "explanation": "Fotossíntese e respiração são complementares: uma produz o que a outra consome (glicose e O2 × CO2 e água), no cloroplasto e na mitocôndria, respectivamente."
  },
  {
   "id": "q102",
@@ -2636,23 +2636,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "102-A",
-    "text": "Glicólise e ciclo de Krebs."
+    "text": "Fase fotoquímica (dependente de luz) e fase bioquímica, ambas no cloroplasto."
    },
    {
     "id": "102-B",
-    "text": "Fase fotoquímica (dependente de luz) e fase bioquímica."
+    "text": "Fase de glicólise no citosol e fase do ciclo de Krebs na matriz mitocondrial."
    },
    {
     "id": "102-C",
-    "text": "Fermentação lática e alcoólica."
+    "text": "Fase lática nas células musculares e fase alcoólica nas leveduras, na ausência de oxigênio."
    },
    {
     "id": "102-D",
-    "text": "Prófase e telófase."
+    "text": "Fase da cadeia respiratória nas cristas e fase de formação de acetil-CoA na matriz mitocondrial."
    }
   ],
-  "correctId": "102-B",
-  "explanation": "A fotossíntese tem fase fotoquímica (com luz) e fase bioquímica, ambas no cloroplasto."
+  "correctId": "102-A",
+  "explanation": "A fotossíntese tem fase fotoquímica (dependente de luz) e fase bioquímica, ambas no cloroplasto."
  },
  {
   "id": "q103",
@@ -2662,23 +2662,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "103-A",
-    "text": "Ela possui mitocôndrias que produzem clorofila."
+    "text": "Ela desenvolve cloroplastos próprios e fabrica a própria clorofila, produzindo glicose com luz como as plantas."
    },
    {
     "id": "103-B",
-    "text": "Ela sequestra e mantém funcionais por algum tempo os cloroplastos das algas de que se alimenta (kleptoplastia); a transferência de genes algais é debatida."
+    "text": "Ela fotossintetiza nas mitocôndrias, que passam a captar luz como cloroplastos e produzem glicose nas células."
    },
    {
     "id": "103-C",
-    "text": "Ela desenvolve folhas como as plantas terrestres."
+    "text": "Ela sequestra e mantém funcionais os cloroplastos das algas de que se alimenta, fotossintetizando com eles."
    },
    {
     "id": "103-D",
-    "text": "Ela respira por quimiossíntese no fundo do mar."
+    "text": "Ela respira por quimiossíntese no fundo do mar, obtendo energia de compostos de enxofre sem usar luz."
    }
   ],
-  "correctId": "103-B",
-  "explanation": "Elysia chlorotica retém cloroplastos funcionais das algas (kleptoplastia) e fotossintetiza por semanas. Se genes da alga foram incorporados ao seu genoma é controverso — a hipótese clássica apoia-se em poucos genes relatados, contestados por estudos genômicos posteriores."
+  "correctId": "103-C",
+  "explanation": "O núcleo ensinado é o roubo de cloroplastos: a lesma sequestra cloroplastos das algas e os mantém funcionais em suas células (kleptoplastia), podendo fotossintetizar por algum tempo."
  },
  {
   "id": "q104",
@@ -2688,23 +2688,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "104-A",
-    "text": "Apenas na superfície iluminada dos oceanos."
+    "text": "Na superfície iluminada dos oceanos e nas folhas das plantas, onde a luz fornece energia para produzir substâncias orgânicas."
    },
    {
     "id": "104-B",
-    "text": "Em ambientes sem luz e sem matéria orgânica: arqueas (metano/ácido sulfúrico) e bactérias nitrificantes do solo."
+    "text": "No citosol de leveduras e células musculares, transformando piruvato em etanol ou lactato sem oxigênio."
    },
    {
     "id": "104-C",
-    "text": "Somente dentro das células dos animais."
+    "text": "Nas plantas durante a noite, quando a energia guardada durante o dia é usada para produzir matéria orgânica."
    },
    {
     "id": "104-D",
-    "text": "Exclusivamente nas plantas durante a noite."
+    "text": "Em ambientes sem luz e sem matéria orgânica: arqueas (metano/ácido sulfúrico) e bactérias nitrificantes do solo."
    }
   ],
-  "correctId": "104-B",
-  "explanation": "A quimiossíntese ocorre sem luz: arqueas de ambientes extremos e bactérias nitrificantes do solo são os exemplos da aula."
+  "correctId": "104-D",
+  "explanation": "A quimiossíntese ocorre sem luz, a partir de energia de reações químicas, CO2 e H2O, em ambientes desprovidos de luz e matéria orgânica: arqueas de ambientes extremos e bactérias nitrificantes do solo."
  },
  {
   "id": "q105",
@@ -2714,7 +2714,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "105-A",
-    "text": "Gastrulação, segmentação e organogênese."
+    "text": "Gastrulação, segmentação e organogênese, nessa ordem."
    },
    {
     "id": "105-B",
@@ -2722,11 +2722,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "105-C",
-    "text": "Organogênese, segmentação e gastrulação."
+    "text": "Organogênese, segmentação e gastrulação, nessa ordem de formação."
    },
    {
     "id": "105-D",
-    "text": "Fecundação, implantação e nascimento, sem outras etapas."
+    "text": "Segmentação, organogênese e gastrulação, nessa ordem de formação."
    }
   ],
   "correctId": "105-B",
@@ -2740,7 +2740,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "106-A",
-    "text": "É uma única célula com o dobro do volume do zigoto."
+    "text": "É uma única célula grande, com o dobro do volume do zigoto, antes da primeira divisão mitótica."
    },
    {
     "id": "106-B",
@@ -2748,11 +2748,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "106-C",
-    "text": "É o estágio em que os órgãos já estão formados."
+    "text": "É o estágio em que os órgãos primordiais já estão formados e o embrião começa a crescer em tamanho."
    },
    {
     "id": "106-D",
-    "text": "É a cavidade digestiva primitiva do embrião."
+    "text": "É a cavidade digestiva primitiva formada por invaginação, com os três folhetos embrionários já definidos."
    }
   ],
   "correctId": "106-B",
@@ -2770,15 +2770,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "107-B",
-    "text": "O embrião se fixa no endométrio e forma a placenta."
+    "text": "O blastocisto se fixa no endométrio, forma a placenta e inicia as trocas com o sangue materno pelo cordão."
    },
    {
     "id": "107-C",
-    "text": "Formam-se os três folhetos embrionários."
+    "text": "Formam-se os três folhetos embrionários por invaginação, dando origem à cavidade digestiva primitiva."
    },
    {
     "id": "107-D",
-    "text": "O tubo neural se forma e inicia a organogênese."
+    "text": "O tubo neural se forma a partir da ectoderme e inicia a organogênese do sistema nervoso embrionário."
    }
   ],
   "correctId": "107-A",
@@ -2792,23 +2792,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "108-A",
-    "text": "O trofoblasto forma o embrião e o embrioblasto forma a placenta."
-   },
-   {
-    "id": "108-B",
     "text": "O trofoblasto forma os anexos embrionários (parte da placenta) e o embrioblasto forma o embrião."
    },
    {
+    "id": "108-B",
+    "text": "O trofoblasto forma o embrião propriamente dito e o embrioblasto forma a placenta e os anexos embrionários."
+   },
+   {
     "id": "108-C",
-    "text": "Ambos formam apenas o sistema nervoso."
+    "text": "Ambos se transformam nos três folhetos embrionários durante a gastrulação, sem origem distinta para placenta e embrião."
    },
    {
     "id": "108-D",
-    "text": "O trofoblasto vira o líquido amniótico e o embrioblasto vira o cordão umbilical."
+    "text": "O trofoblasto se torna o líquido amniótico e o embrioblasto se torna o cordão umbilical do embrião em desenvolvimento."
    }
   ],
-  "correctId": "108-B",
-  "explanation": "No blastocisto, o trofoblasto origina anexos/placenta e o embrioblasto origina o embrião (fonte de células-tronco)."
+  "correctId": "108-A",
+  "explanation": "No blastocisto, o trofoblasto origina os anexos embrionários e parte da placenta, enquanto o embrioblasto origina o embrião (fonte de células-tronco)."
  },
  {
   "id": "q109",
@@ -2822,15 +2822,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "109-B",
-    "text": "O zigoto se divide em blastômeros sem mudar de volume."
+    "text": "O zigoto se divide repetidamente em blastômeros menores, sem alterar o volume total do embrião inicial."
    },
    {
     "id": "109-C",
-    "text": "Os órgãos se formam a partir dos folhetos."
+    "text": "Os folhetos embrionários se diferenciam e se transformam nos órgãos do embrião em desenvolvimento."
    },
    {
     "id": "109-D",
-    "text": "O blastocisto se implanta no útero."
+    "text": "O blastocisto se fixa no endométrio do útero e começa a formar a placenta e os anexos embrionários."
    }
   ],
   "correctId": "109-A",
@@ -2844,7 +2844,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "110-A",
-    "text": "Ectoderme: sistema digestivo; mesoderme: epiderme; endoderme: ossos."
+    "text": "Ectoderme: sistema digestivo e respiratório; mesoderme: epiderme e sistema nervoso; endoderme: músculos e ossos."
    },
    {
     "id": "110-B",
@@ -2852,11 +2852,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "110-C",
-    "text": "Todos os três folhetos originam apenas a pele."
+    "text": "Ectoderme: ossos e músculos; mesoderme: epiderme e sistema nervoso; endoderme: coração e vasos sanguíneos."
    },
    {
     "id": "110-D",
-    "text": "Ectoderme: ossos; mesoderme: nervos; endoderme: músculos."
+    "text": "Ectoderme: músculos e ossos; mesoderme: sistema nervoso e epiderme; endoderme: sistema digestivo e respiratório."
    }
   ],
   "correctId": "110-B",
@@ -2870,7 +2870,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "111-A",
-    "text": "A cavidade onde ficam os órgãos (celoma)."
+    "text": "A cavidade corporal onde ficam os órgãos internos do embrião, formada durante a gastrulação."
    },
    {
     "id": "111-B",
@@ -2878,11 +2878,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "111-C",
-    "text": "O rompimento da cavidade amniótica no parto."
+    "text": "O rompimento da cavidade amniótica que ocorre no parto, liberando o líquido ao redor do bebê."
    },
    {
     "id": "111-D",
-    "text": "A fixação do blastocisto no endométrio."
+    "text": "A fixação do blastocisto na parede do útero, com a formação dos anexos embrionários e da placenta."
    }
   ],
   "correctId": "111-B",
@@ -2896,19 +2896,19 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "112-A",
-    "text": "Logo após a fecundação, ainda como zigoto."
+    "text": "Logo após a fecundação, quando o zigoto ainda é uma única célula diploide que iniciará as divisões de segmentação."
    },
    {
     "id": "112-B",
-    "text": "Ao final da 8ª semana após a fecundação, quando os órgãos primordiais já se formaram e predomina o crescimento."
+    "text": "Ao final da 8ª semana após a fecundação, quando termina a organogênese principal e começa o crescimento fetal."
    },
    {
     "id": "112-C",
-    "text": "Somente no momento do nascimento."
+    "text": "No momento do nascimento, quando o bebê deixa o útero e passa a respirar o ar com os próprios pulmões."
    },
    {
     "id": "112-D",
-    "text": "Durante a segmentação, na fase de mórula."
+    "text": "Durante a segmentação, na fase de mórula, quando o embrião tem cerca de 12 a 32 blastômeros agrupados."
    }
   ],
   "correctId": "112-B",
@@ -2922,23 +2922,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "113-A",
-    "text": "Um método contraceptivo permanente."
+    "text": "Um método contraceptivo permanente, que impede a passagem dos espermatozoides pelas tubas uterinas."
    },
    {
     "id": "113-B",
-    "text": "Uma técnica de reprodução assistida em que a fecundação é realizada fora do corpo humano."
+    "text": "A implantação natural do blastocisto no endométrio, após a fecundação ter ocorrido na tuba uterina."
    },
    {
     "id": "113-C",
-    "text": "A implantação natural do blastocisto no útero."
+    "text": "Uma técnica de reprodução assistida em que a fecundação é realizada fora do corpo humano, em laboratório."
    },
    {
     "id": "113-D",
-    "text": "A produção de gametas nos testículos."
+    "text": "A produção e maturação de gametas femininos no ovário, com liberação do óvulo na ovulação."
    }
   ],
-  "correctId": "113-B",
-  "explanation": "Na FIV, a fecundação acontece fora do corpo, em laboratório, como técnica de reprodução assistida."
+  "correctId": "113-C",
+  "explanation": "Na FIV, técnica de reprodução assistida, a fecundação é realizada fora do corpo humano, em laboratório."
  },
  {
   "id": "q114",
@@ -2948,23 +2948,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "114-A",
-    "text": "São métodos de barreira que impedem a entrada dos espermatozoides."
+    "text": "São métodos de barreira, sem ação hormonal, com eficácia de cerca de 82% no uso típico."
    },
    {
     "id": "114-B",
-    "text": "Impedem a ovulação e a passagem dos espermatozoides para o útero; eficácia de até 99,8% com uso correto e consistente (no uso típico, menor)."
+    "text": "Impedem a ovulação hormonalmente e protegem contra ISTs, com eficácia de cerca de 98%."
    },
    {
     "id": "114-C",
-    "text": "Protegem contra todas as ISTs, inclusive o HIV."
+    "text": "São dispositivos de cobre intrauterinos, com eficácia de cerca de 99% no uso prolongado."
    },
    {
     "id": "114-D",
-    "text": "São dispositivos de cobre sem hormônios."
+    "text": "Impedem a ovulação e a passagem dos espermatozoides, com eficácia de até 99,8% no uso correto."
    }
   ],
-  "correctId": "114-B",
-  "explanation": "Injetável e adesivo são hormonais: inibem a ovulação e dificultam a passagem dos espermatozoides. Os 99,8% valem para o uso correto e consistente; no uso típico a eficácia é menor."
+  "correctId": "114-D",
+  "explanation": "Injetável e adesivo são métodos hormonais: impedem a ovulação e a passagem dos espermatozoides para o interior do útero. Os 99,8% valem para o uso correto e consistente; no uso típico a eficácia é menor. Não protegem contra ISTs."
  },
  {
   "id": "q115",
@@ -2978,15 +2978,15 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "115-B",
-    "text": "Um adesivo aplicado na pele por sete dias."
+    "text": "Um adesivo aplicado na pele por sete dias, trocado a cada semana durante três semanas seguidas de uso."
    },
    {
     "id": "115-C",
-    "text": "Uma injeção mensal de progesterona."
+    "text": "Uma injeção mensal ou trimestral de progesterona, aplicada no músculo com doses hormonais prolongadas."
    },
    {
     "id": "115-D",
-    "text": "Um dispositivo intrauterino de cobre."
+    "text": "Um dispositivo de metal colocado dentro do útero, sem hormônios, que dificulta a ação dos espermatozoides."
    }
   ],
   "correctId": "115-A",
@@ -2996,27 +2996,27 @@ var BIOQUEST_QUESTIONS = [
   "id": "q116",
   "category": "Embriologia, contracepção e ISTs",
   "subcategory": "Métodos contraceptivos",
-  "question": "Qual é o prazo e o cuidado da pílula do dia seguinte (contracepção de emergência)?",
+  "question": "Qual é o cuidado correto com a pílula do dia seguinte, tomada em até 72 horas após a relação desprotegida?",
   "options": [
    {
     "id": "116-A",
-    "text": "A pílula de levonorgestrel deve ser tomada idealmente até 72 horas após a relação (quanto antes, melhor); outros esquemas podem ser usados até 5 dias, conforme orientação médica — e não protege contra ISTs."
+    "text": "Pode ser usada toda semana como método regular, substituindo a camisinha e outros anticoncepcionais."
    },
    {
     "id": "116-B",
-    "text": "Pode ser usada como método regular toda semana sem efeitos."
+    "text": "Reduz o risco de gravidez após a relação, sendo mais eficaz quanto mais cedo for tomada."
    },
    {
     "id": "116-C",
-    "text": "Protege contra ISTs e dispensa a camisinha."
+    "text": "Age como barreira física durante a relação, impedindo o contato com o sêmen como a camisinha."
    },
    {
     "id": "116-D",
-    "text": "Interrompe uma gravidez já estabelecida."
+    "text": "Libera hormônios continuamente por semanas, impedindo a ovulação em todo o ciclo menstrual."
    }
   ],
-  "correctId": "116-A",
-  "explanation": "A contracepção de emergência de levonorgestrel funciona melhor nas primeiras 72h; a OMS admite outros esquemas até 5 dias. Não protege contra ISTs nem interrompe gravidez estabelecida."
+  "correctId": "116-B",
+  "explanation": "Tomada em até 72 horas após a relação, quanto antes melhor, a pílula do dia seguinte reduz o risco de gravidez; o uso repetitivo, em altas doses hormonais, pode trazer complicações como alterações do ciclo menstrual."
  },
  {
   "id": "q117",
@@ -3026,23 +3026,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "117-A",
-    "text": "É uma infecção bacteriana curável com antibiótico em uma dose."
-   },
-   {
-    "id": "117-B",
     "text": "Não tem cura, fica ativa no corpo, causa ardência/coceira/dor e as bolhas podem voltar conforme a imunidade."
    },
    {
+    "id": "117-B",
+    "text": "É uma infecção bacteriana curável com antibiótico, que elimina a bactéria do corpo em poucos dias de tratamento."
+   },
+   {
     "id": "117-C",
-    "text": "É prevenível apenas com a vacina contra HPV."
+    "text": "É prevenível com a vacina contra HPV, que protege contra o vírus do herpes e suas lesões genitais recorrentes."
    },
    {
     "id": "117-D",
-    "text": "Afeta apenas os ossos e o sangue."
+    "text": "Provoca ferida genital indolor que desaparece sozinha, sem bolhas, ardência ou coceira recorrentes na região genital."
    }
   ],
-  "correctId": "117-B",
-  "explanation": "O herpes genital não tem cura: permanece no corpo e as bolhas podem reaparecer, causando ardência, coceira e dor."
+  "correctId": "117-A",
+  "explanation": "O herpes genital não tem cura: a doença fica ativa no corpo, causa ardência, coceira e dor, e as bolhas podem se formar novamente, dependendo do sistema imune."
  },
  {
   "id": "q118",
@@ -3052,7 +3052,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "118-A",
-    "text": "É o câncer mais raro entre as mulheres brasileiras."
+    "text": "É um tumor pouco frequente entre as mulheres brasileiras, raramente associado a infecções sexualmente transmissíveis."
    },
    {
     "id": "118-B",
@@ -3060,11 +3060,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "118-C",
-    "text": "Não tem nenhuma relação com ISTs."
+    "text": "Não tem relação com ISTs, surgindo de alterações genéticas independentes da infecção por vírus transmitidos na relação sexual."
    },
    {
     "id": "118-D",
-    "text": "É causado pela bactéria Treponema pallidum."
+    "text": "É causado pela bactéria Treponema pallidum, a mesma que provoca a sífilis e suas lesões genitais características."
    }
   ],
   "correctId": "118-B",
@@ -3078,23 +3078,23 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "119-A",
-    "text": "É o material entre as células (substância fundamental amorfa + fibras proteicas), com funções de ancoragem, resistência, preenchimento e transporte."
+    "text": "É o revestimento de células justapostas, com pouca matriz, que reveste superfícies e produz secreções em glândulas do corpo."
    },
    {
     "id": "119-B",
-    "text": "É o nome dado ao citoplasma das células epiteliais."
+    "text": "É o conjunto de células alongadas, ricas em actina e miosina, que se contraem para produzir movimentos do corpo e de órgãos."
    },
    {
     "id": "119-C",
-    "text": "É uma membrana que envolve apenas o tecido nervoso."
+    "text": "É o material entre as células (substância fundamental amorfa + fibras proteicas), com funções de ancoragem, resistência, preenchimento e transporte."
    },
    {
     "id": "119-D",
-    "text": "São organelas que produzem hormônios nas glândulas."
+    "text": "É a rede de neurônios e células da glia, sem matriz extracelular abundante, que recebe estímulos e transmite impulsos pelo corpo."
    }
   ],
-  "correctId": "119-A",
-  "explanation": "A matriz extracelular (água/íons + fibras elásticas, colágenas e reticulares) ancora, resiste, preenche e transporta entre as células."
+  "correctId": "119-C",
+  "explanation": "A matriz extracelular é formada por substância fundamental amorfa (água, íons) e proteínas fibrosas (elásticas, colágenas e reticulares), com funções de ancoragem, resistência, preenchimento e transporte entre as células."
  },
  {
   "id": "q120",
@@ -3104,7 +3104,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "120-A",
-    "text": "Células afastadas, muita matriz, vascularizado e origem apenas na mesoderme."
+    "text": "Células afastadas umas das outras, muita matriz extracelular, tecido vascularizado e origem embrionária restrita ao folheto mesodérmico do embrião."
    },
    {
     "id": "120-B",
@@ -3112,11 +3112,11 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "120-C",
-    "text": "Células que se contraem e poucos vasos, originado só da ectoderme."
+    "text": "Células alongadas que se contraem por actina e miosina, pouca matriz, tecido vascularizado e origem embrionária no folheto ectodérmico em desenvolvimento."
    },
    {
     "id": "120-D",
-    "text": "Matriz líquida abundante e células sem núcleo."
+    "text": "Matriz extracelular líquida abundante, células suspensas no plasma e ausência de núcleos nas células sanguíneas circulantes, transportando gases, nutrientes e hormônios pelo corpo."
    }
   ],
   "correctId": "120-B",
