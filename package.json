@@ -1,0 +1,10 @@
+{
+  "name": "bioquest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Jogo interativo de Biologia com 60 questões, gamificação e suporte offline.",
+  "scripts": {
+    "test": "node test/run.js",
+    "demo": "python3 -m http.server 8765"
+  }
+}
