@@ -754,7 +754,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "29-A",
-  "explanation": "Na respiração aeróbica, a glicose é degradada, formando gás carbônico e água, com liberação de energia armazenada em ATP. #### Fermentação — 3 questões"
+  "explanation": "Na respiração aeróbica, a glicose é degradada, formando gás carbônico e água, com liberação de energia armazenada em ATP."
  },
  {
   "id": "q30",
@@ -832,7 +832,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "32-D",
-  "explanation": "Leveduras podem realizar fermentação alcoólica, formando etanol e gás carbônico. #### Fotossíntese — 4 questões"
+  "explanation": "Leveduras podem realizar fermentação alcoólica, formando etanol e gás carbônico."
  },
  {
   "id": "q33",
@@ -936,7 +936,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "36-D",
-  "explanation": "O oxigênio liberado na fotossíntese vem da quebra de moléculas de água durante as reações dependentes de luz. #### Quimiossíntese — 3 questões"
+  "explanation": "O oxigênio liberado na fotossíntese vem da quebra de moléculas de água durante as reações dependentes de luz."
  },
  {
   "id": "q37",
@@ -1118,7 +1118,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "43-C",
-  "explanation": "A implantação ocorre quando o blastocisto se fixa no endométrio, que reveste internamente o útero. #### Métodos contraceptivos — 4 questões"
+  "explanation": "A implantação ocorre quando o blastocisto se fixa no endométrio, que reveste internamente o útero."
  },
  {
   "id": "q44",
@@ -1222,7 +1222,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "47-D",
-  "explanation": "A contracepção de emergência pode reduzir o risco de gravidez após uma relação desprotegida. Não é método de prevenção de ISTs nem interrompe uma gravidez já estabelecida. #### Infecções sexualmente transmissíveis (ISTs) — 4 questões"
+  "explanation": "A contracepção de emergência pode reduzir o risco de gravidez após uma relação desprotegida. Não é método de prevenção de ISTs nem interrompe uma gravidez já estabelecida."
  },
  {
   "id": "q48",
@@ -1552,7 +1552,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "60-C",
-    "text": "É involuntário e estriado."
+    "text": "É estriado e involuntário, com contração rítmica (sístole e diástole)."
    },
    {
     "id": "60-D",
@@ -1560,7 +1560,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "60-C",
-  "explanation": "O músculo cardíaco apresenta estriações, mas funciona involuntariamente, realizando contrações rítmicas."
+  "explanation": "O músculo cardíaco é estriado (com estrias), mas funciona involuntariamente, com contrações rítmicas vigorosas. Células uni ou binucleadas, núcleo central."
  },
  {
   "id": "q61",
@@ -1648,7 +1648,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "64-A",
-    "text": "A eucromatina tem DNA ativo (nucleossomos mais separados) e a heterocromatina tem DNA inativo (mais condensada)."
+    "text": "A eucromatina é geralmente mais acessível e transcrita (nucleossomos mais separados) e a heterocromatina é geralmente mais condensada e menos transcrita."
    },
    {
     "id": "64-B",
@@ -1664,7 +1664,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "64-A",
-  "explanation": "Na eucromatina os nucleossomos ficam mais separados e o DNA pode ser lido; na heterocromatina ficam condensados e inativos."
+  "explanation": "Na eucromatina os nucleossomos ficam mais separados e o DNA tende a ser lido; na heterocromatina ficam mais condensados e tendem a não ser transcritos. É um gradiente: a heterocromatina facultativa pode ser ativada."
  },
  {
   "id": "q65",
@@ -1852,7 +1852,7 @@ var BIOQUEST_QUESTIONS = [
   "id": "q72",
   "category": "Interfase",
   "subcategory": "Ciclo celular",
-  "question": "Além do DNA, o que também é duplicado durante a interfase (fase S)?",
+  "question": "Em células animais, além do DNA, o que também é duplicado durante a fase S da interfase?",
   "options": [
    {
     "id": "72-A",
@@ -1872,7 +1872,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "72-B",
-  "explanation": "Na fase S são duplicados o DNA e os centríolos, preparando a célula para a divisão."
+  "explanation": "Em células animais, na fase S são duplicados o DNA e o centrossomo (centríolos), preparando a célula para a divisão. Células vegetais superiores não têm centríolos."
  },
  {
   "id": "q73",
@@ -1956,7 +1956,7 @@ var BIOQUEST_QUESTIONS = [
   "id": "q76",
   "category": "Interfase",
   "subcategory": "Ciclo celular",
-  "question": "Qual etapa do ciclo celular ocupa cerca de 90% do tempo de vida de uma célula típica?",
+  "question": "Qual etapa ocupa a maior parte do ciclo celular?",
   "options": [
    {
     "id": "76-A",
@@ -1976,7 +1976,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "76-B",
-  "explanation": "A interfase é a fase mais longa do ciclo celular, ocupando cerca de 90% do tempo de vida da célula."
+  "explanation": "A interfase é a fase mais longa do ciclo celular (os slides indicam cerca de 90% do ciclo), pois nela a célula realiza suas atividades e se prepara para dividir."
  },
  {
   "id": "q77",
@@ -2027,7 +2027,7 @@ var BIOQUEST_QUESTIONS = [
     "text": "Eles produzem gametas haploides."
    }
   ],
-  "correctId": "78-B",
+  "correctId": "78-A",
   "explanation": "Na prófase o par de centríolos se afasta para os polos e começa a organizar o fuso mitótico."
  },
  {
@@ -2142,7 +2142,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "83-A",
-    "text": "Os cromossomos homólogos se alinham em pares na placa metafásica, unidos pelos quiasmas."
+    "text": "Os cromossomos homólogos se alinham na placa metafásica como bivalentes (pares), prontos para se separar na anáfase I."
    },
    {
     "id": "83-B",
@@ -2158,7 +2158,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "83-A",
-  "explanation": "Na metáfase I, os pares de homólogos se posicionam juntos na placa, ligados pelos quiasmas do crossing-over."
+  "explanation": "Na metáfase I, os pares de homólogos (bivalentes) se orientam na placa metafásica. Os quiasmas, da prófase I, mantêm os homólogos pareados até a anáfase I."
  },
  {
   "id": "q84",
@@ -2428,7 +2428,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "94-A",
-    "text": "Glicólise: 2 ATPs; ciclo de Krebs: 2 ATPs; cadeia transportadora: 34 ATPs; total 38 ATPs."
+    "text": "Glicólise: 2 ATPs líquidos; ciclo de Krebs: 2 ATPs; cadeia transportadora: cerca de 26 a 28 ATPs; total aproximado de 30 a 32 ATPs (modelos didáticos antigos citavam 38)."
    },
    {
     "id": "94-B",
@@ -2444,7 +2444,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "94-A",
-  "explanation": "No modelo da aula: glicólise 2 + ciclo de Krebs 2 + cadeia transportadora 34 = 38 ATPs por glicose."
+  "explanation": "Pelas contas atuais, a glicose rende cerca de 30 a 32 ATPs (glicólise 2 líquidos, ciclo de Krebs 2 e cadeia transportadora 26–28, conforme a lançadeira de NADH). O valor clássico de 38 ATPs era teórico e hoje é considerado superestimado."
  },
  {
   "id": "q95",
@@ -2514,7 +2514,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "97-C",
-    "text": "Fermentação: 2 ATPs; respiração: 38 ATPs (modelo da aula)."
+    "text": "Fermentação: 2 ATPs; respiração aeróbica: cerca de 30 ATPs."
    },
    {
     "id": "97-D",
@@ -2522,7 +2522,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "97-C",
-  "explanation": "A fermentação rende só 2 ATPs (apenas a glicólise), muito menos que os 38 ATPs da respiração aeróbica."
+  "explanation": "A fermentação rende só 2 ATPs (apenas a glicólise), muito menos que os cerca de 30 ATPs da respiração aeróbica completa (modelos antigos citavam 38)."
  },
  {
   "id": "q98",
@@ -2532,7 +2532,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "98-A",
-    "text": "O sabor azedo de iogurte/coalhada (ácido lático) e a câimbra por demanda de energia com carência de oxigênio."
+    "text": "O sabor azedo das coalhadas e dos iogurtes (acúmulo de ácido lático) e a fadiga muscular em exercícios intensos com baixa oferta de oxigênio."
    },
    {
     "id": "98-B",
@@ -2548,7 +2548,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "98-A",
-  "explanation": "O ácido lático dá o sabor azedo a iogurtes/coalhadas; no músculo, a falta de O2 no esforço causa câimbra."
+  "explanation": "O ácido lático dá o sabor azedo a iogurtes e coalhadas. No músculo, em esforço intenso com pouca oferta de oxigênio, a célula recorre à fermentação lática — o lactato não é a causa direta da câimbra, que é multifatorial."
  },
  {
   "id": "q99",
@@ -2666,7 +2666,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "103-B",
-    "text": "Ela rouba cloroplastos das algas de que se alimenta e incorpora genes da alga, mantendo-os funcionais."
+    "text": "Ela sequestra e mantém funcionais por algum tempo os cloroplastos das algas de que se alimenta (kleptoplastia); a transferência de genes algais é debatida."
    },
    {
     "id": "103-C",
@@ -2678,7 +2678,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "103-B",
-  "explanation": "Elysia chlorotica sequestra cloroplastos das algas e incorpora genes delas, vivendo de luz solar por até um ano."
+  "explanation": "Elysia chlorotica retém cloroplastos funcionais das algas (kleptoplastia) e fotossintetiza por semanas. Se genes da alga foram incorporados ao seu genoma é controverso — a hipótese clássica apoia-se em poucos genes relatados, contestados por estudos genômicos posteriores."
  },
  {
   "id": "q104",
@@ -2900,7 +2900,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "112-B",
-    "text": "Após a nêurula, ao final da 8ª semana após a fecundação, quando começa a formação dos órgãos."
+    "text": "Ao final da 8ª semana após a fecundação, quando os órgãos primordiais já se formaram e predomina o crescimento."
    },
    {
     "id": "112-C",
@@ -2912,7 +2912,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "112-B",
-  "explanation": "Após a nêurula (fim da 8ª semana), inicia-se a formação dos órgãos e o embrião passa a ser chamado de feto."
+  "explanation": "Entre a 3ª e a 8ª semana os folhetos se transformam em órgãos (organogênese). Ao final da 8ª semana após a fecundação termina o período embrionário e começa o período fetal, de crescimento e maturação."
  },
  {
   "id": "q113",
@@ -2952,7 +2952,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "114-B",
-    "text": "Impedem a ovulação e a passagem dos espermatozoides para o útero, com eficácia de 99,8%."
+    "text": "Impedem a ovulação e a passagem dos espermatozoides para o útero; eficácia de até 99,8% com uso correto e consistente (no uso típico, menor)."
    },
    {
     "id": "114-C",
@@ -2964,7 +2964,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "114-B",
-  "explanation": "Injetável e adesivo são hormonais: inibem a ovulação e dificultam a passagem dos espermatozoides (eficácia de 99,8%)."
+  "explanation": "Injetável e adesivo são hormonais: inibem a ovulação e dificultam a passagem dos espermatozoides. Os 99,8% valem para o uso correto e consistente; no uso típico a eficácia é menor."
  },
  {
   "id": "q115",
@@ -3000,7 +3000,7 @@ var BIOQUEST_QUESTIONS = [
   "options": [
    {
     "id": "116-A",
-    "text": "Deve ser tomada até 72 horas após a relação; quanto mais cedo, maior a eficácia — e não protege contra ISTs."
+    "text": "A pílula de levonorgestrel deve ser tomada idealmente até 72 horas após a relação (quanto antes, melhor); outros esquemas podem ser usados até 5 dias, conforme orientação médica — e não protege contra ISTs."
    },
    {
     "id": "116-B",
@@ -3016,7 +3016,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "116-A",
-  "explanation": "A pílula do dia seguinte deve ser tomada em até 72h (quanto antes, melhor) e não protege contra ISTs."
+  "explanation": "A contracepção de emergência de levonorgestrel funciona melhor nas primeiras 72h; a OMS admite outros esquemas até 5 dias. Não protege contra ISTs nem interrompe gravidez estabelecida."
  },
  {
   "id": "q117",
@@ -3056,7 +3056,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "118-B",
-    "text": "É o terceiro câncer mais incidente entre as mulheres no Brasil, associado a tipos de HPV preveníveis por vacina."
+    "text": "É um dos cânceres mais incidentes entre as mulheres no Brasil, associado a tipos de HPV preveníveis por vacina."
    },
    {
     "id": "118-C",
@@ -3068,7 +3068,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "118-B",
-  "explanation": "No Brasil, o câncer de colo do útero é o terceiro mais incidente entre mulheres e está ligado ao HPV."
+  "explanation": "O câncer do colo do útero está entre os mais incidentes entre mulheres no Brasil e é causado por tipos oncogênicos de HPV, preveníveis por vacinação."
  },
  {
   "id": "q119",
@@ -3108,7 +3108,7 @@ var BIOQUEST_QUESTIONS = [
    },
    {
     "id": "120-B",
-    "text": "Células justapostas, pouca matriz, avascularizado (nutrido por difusão da lâmina basal) e único tecido com origem nos três folhetos."
+    "text": "Células justapostas, pouca matriz, avascularizado (nutrido por difusão a partir do conjuntivo subjacente, através da lâmina basal) e único tecido com origem nos três folhetos."
    },
    {
     "id": "120-C",
