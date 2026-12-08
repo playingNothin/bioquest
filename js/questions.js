@@ -2210,7 +2210,7 @@ var BIOQUEST_QUESTIONS = [
    }
   ],
   "correctId": "85-C",
-  "explanation": "Após a meiose I formam-se duas células haploides, porém os cromossomos ainda estão duplicados (duas cromátides)."
+  "explanation": "Na telófase I, a carioteca e o nucléolo se reconstroem e a citocinese I separa o citoplasma: formam-se duas células com metade dos cromossomos da célula-mãe (haploides), mas cada cromossomo ainda está duplicado, com suas duas cromátides-irmãs — a separação delas só virá na meiose II."
  },
  {
   "id": "q86",

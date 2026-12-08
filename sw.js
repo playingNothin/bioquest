@@ -1,6 +1,6 @@
 /* BioQuest — Service Worker: cache do app shell para uso offline.
  * Assets estáticos e relativos ao escopo (funciona em GitHub Pages /<repo>/). */
-var CACHE = "bioquest-v4";
+var CACHE = "bioquest-v5";
 var PRECACHE = [
   "./",
   "./index.html",
