@@ -50,15 +50,15 @@
     function assert(cond, msg) { if (!cond) throw new Error(msg); }
 
     // ---------- integridade do banco (§8, testes 1–7) ----------
-    t(1, "Existem exatamente 60 questões", function () {
-      assert(QS.length === 60, "encontradas " + QS.length);
+    t(1, "Existem exatamente 120 questões", function () {
+      assert(QS.length === 120, "encontradas " + QS.length);
       return QS.length + " questões";
     });
     t(2, "Todos os IDs são exclusivos", function () {
       var seen = {}, dup = null;
       QS.forEach(function (q) { if (seen[q.id]) dup = q.id; seen[q.id] = true; });
       assert(!dup, "id duplicado: " + dup);
-      return "60 IDs únicos";
+      return "120 IDs únicos";
     });
     t(3, "Cada questão possui quatro alternativas", function () {
       QS.forEach(function (q) { assert(q.options && q.options.length === 4, q.id + " não tem 4 alternativas"); });
@@ -75,11 +75,11 @@
       QS.forEach(function (q) {
         assert(q.options.some(function (o) { return o.id === q.correctId; }), q.id + ": correctId inválido");
       });
-      return "gabarito válido nas 60";
+      return "gabarito válido nas 120";
     });
     t(6, "Todas as questões possuem explicação", function () {
       QS.forEach(function (q) { assert(q.explanation && q.explanation.trim().length > 0, q.id + " sem explicação"); });
-      return "60 explicações presentes";
+      return "120 explicações presentes";
     });
     t(7, "Quantidades por categoria estão corretas", function () {
       var counts = {};
@@ -172,7 +172,7 @@
       assert(E.masteredCount(s) === 0, "progresso contou erro como concluído");
       E.answer(s, QS, QS[5].id, QS[5].correctId);
       assert(E.masteredCount(s) === 1, "progresso não contou o acerto");
-      return "0/60 após erro → 1/60 após acerto";
+      return "0/120 após erro → 1/120 após acerto";
     });
     t(18, "Questão já dominada não gera XP adicional na revisão", function () {
       var s = fresh(E);
@@ -224,12 +224,12 @@
       }
       return "sem confirmação, nada é apagado";
     });
-    t(22, "Todas as 60 questões podem ser concluídas", function () {
+    t(22, "Todas as 120 questões podem ser concluídas", function () {
       var s = fresh(E);
       QS.forEach(function (q) { E.answer(s, QS, q.id, q.correctId); });
-      assert(E.masteredCount(s) === 60, "dominadas = " + E.masteredCount(s));
-      assert(s.achievements["dominadas-60"] === true, "conquista de 60 dominadas ausente");
-      return "60/60 dominadas, conquista desbloqueada";
+      assert(E.masteredCount(s) === 120, "dominadas = " + E.masteredCount(s));
+      assert(s.achievements["dominadas-120"] === true, "conquista de 120 dominadas ausente");
+      return "120/120 dominadas, conquista desbloqueada";
     });
     t(23, "Estatísticas finais correspondem aos resultados reais", function () {
       var s = fresh(E);
@@ -279,7 +279,7 @@
     });
     t(102, "§11: sequência de posições corretas não é fixa nem cíclica", function () {
       var seq = [];
-      for (var i = 0; i < 60; i++) seq.push(E.correctPosition(E.shuffleOptions(QS[i]), QS[i].correctId));
+      for (var i = 0; i < QS.length; i++) seq.push(E.correctPosition(E.shuffleOptions(QS[i]), QS[i].correctId));
       var seqStr = seq.join(",");
       var cyclic = true;
       for (var k = 1; k < seq.length; k++) { if (seq[k] !== (seq[k - 1] + 1) % 4) { cyclic = false; break; } }
@@ -293,7 +293,7 @@
     t(103, "§11: novas partidas produzem distribuições diferentes", function () {
       var g1 = E.newGame(QS), g2 = E.newGame(QS);
       var sameOrder = g1.order.join(",") === g2.order.join(",");
-      assert(g1.order.length === 60 && g2.order.length === 60, "ordem com tamanho errado");
+      assert(g1.order.length === QS.length && g2.order.length === QS.length, "ordem com tamanho errado");
       assert(!sameOrder, "duas partidas geraram a mesma ordem de questões");
       var p1 = E.correctPosition(E.shuffleOptions(QS[0]), QS[0].correctId);
       assert(p1 >= 0 && p1 < 4, "posição da correta inválida");

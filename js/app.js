@@ -70,8 +70,8 @@
     $("hud-streak").textContent = state.streak;
     $("q-xp").textContent = "⭐ " + state.xp + " XP";
     var mastered = E.masteredCount(state);
-    $("q-progress-text").textContent = "Dominadas: " + mastered + "/60";
-    $("progress-fill").style.width = (mastered / 60 * 100) + "%";
+    $("q-progress-text").textContent = "Dominadas: " + mastered + "/" + QS.length;
+    $("progress-fill").style.width = (mastered / QS.length * 100) + "%";
     $("progress-bar").setAttribute("aria-valuenow", mastered);
   }
 
@@ -101,8 +101,8 @@
     var xp = state ? state.xp : 0;
     var retryCount = state ? E.questionsNeedingRetry(state).length : 0;
     $("home-stats").innerHTML =
-      '<div class="stat-chip"><strong>60</strong><span>questões</span></div>' +
-      '<div class="stat-chip"><strong>' + mastered + "/60</strong><span>dominadas</span></div>" +
+      '<div class="stat-chip"><strong>' + QS.length + '</strong><span>questões</span></div>' +
+      '<div class="stat-chip"><strong>' + mastered + "/" + QS.length + '</strong><span>dominadas</span></div>' +
       '<div class="stat-chip"><strong>' + xp + " XP</strong><span>experiência</span></div>" +
       '<div class="stat-chip"><strong>Nível ' + E.levelForXp(xp) + "</strong><span>" + esc(E.levelNameForXp(xp)) + "</span></div>";
     $("btn-continue").hidden = !hasSaved;
@@ -148,10 +148,10 @@
     if (mode === "review") {
       $("q-counter").textContent = "Revisão · " + (state.reviewIndex + 1) + " de " + state.reviewIds.length;
     } else {
-      $("q-counter").textContent = "Questão " + (state.currentIndex + 1) + " de 60" +
+      $("q-counter").textContent = "Questão " + (state.currentIndex + 1) + " de " + QS.length +
         (state.mastered[qid] ? " · já dominada ✓" : "");
     }
-    $("q-progress-text").textContent = "Dominadas: " + mastered + "/60";
+    $("q-progress-text").textContent = "Dominadas: " + mastered + "/" + QS.length;
     $("q-category").textContent = q.category;
     $("q-subcategory").textContent = q.subcategory;
     $("q-text").textContent = q.question;
@@ -236,7 +236,7 @@
       if (r.unlocked.length) {
         setTimeout(function () { toast("🏆 Nova conquista: " + r.unlocked.map(achLabel).join(", ")); }, 60);
       }
-      celebrate(r.unlocked.length > 0 || E.masteredCount(state) === 60);
+      celebrate(r.unlocked.length > 0 || E.masteredCount(state) >= QS.length);
     } else if (r.result === "wrong") {
       E.recordAttempt(state, q.id, "wrong");
       save();
@@ -267,7 +267,7 @@
 
   function isLast() {
     if (mode === "review") return state.reviewIndex >= state.reviewIds.length - 1;
-    return state.currentIndex >= state.order.length - 1 || E.masteredCount(state) >= 60;
+    return state.currentIndex >= state.order.length - 1 || E.masteredCount(state) >= QS.length;
   }
 
   function nextStep() {
@@ -276,7 +276,7 @@
       if (state.reviewIndex >= state.reviewIds.length) { E.exitReview(state); save(); showResults(); return; }
     } else {
       E.advance(state, state.order.length);
-      if (state.finished || E.masteredCount(state) >= 60) {
+      if (state.finished || E.masteredCount(state) >= QS.length) {
         save();
         showResults();
         return;
@@ -304,10 +304,10 @@
     var mastered = E.masteredCount(state);
     var retryCount = E.questionsNeedingRetry(state).length;
     var firstTry = state.stats.correctFirstTry;
-    var pct = Math.round(firstTry / 60 * 100);
+    var pct = Math.round(firstTry / QS.length * 100);
     var msg;
-    if (mastered >= 60 && pct >= 70) msg = "Desempenho fantástico! Você dominou todos os conteúdos com muita segurança. Continue revisando para fixar ainda mais! 🚀";
-    else if (mastered >= 60) msg = "Parabéns! Você dominou as 60 questões. Rever as explicações das questões mais difíceis vai deixar o aprendizado ainda mais sólido. 💪";
+    if (mastered >= QS.length && pct >= 70) msg = "Desempenho fantástico! Você dominou todos os conteúdos com muita segurança. Continue revisando para fixar ainda mais! 🚀";
+    else if (mastered >= QS.length) msg = "Parabéns! Você dominou todas as " + QS.length + " questões. Rever as explicações das questões mais difíceis vai deixar o aprendizado ainda mais sólido. 💪";
     else if (mastered >= 40) msg = "Ótimo esforço! Você já domina boa parte do conteúdo. Continue de onde parou para completar o desafio. 🌱";
     else msg = "Muito bem por ter começado! Cada explicação que você leu já foi um passo de aprendizado. Continue no seu ritmo — sem pressa e sem penalidades. 🌿";
 
@@ -315,7 +315,7 @@
 
     var achCount = Object.keys(state.achievements).length;
     $("results-grid").innerHTML =
-      '<div class="stat-chip"><strong>' + mastered + "/60</strong><span>dominadas</span></div>" +
+      '<div class="stat-chip"><strong>' + mastered + "/" + QS.length + '</strong><span>dominadas</span></div>' +
       '<div class="stat-chip"><strong>' + state.xp + " XP</strong><span>XP total</span></div>" +
       '<div class="stat-chip"><strong>Nível ' + E.levelForXp(state.xp) + '</strong><span>' + esc(E.levelNameForXp(state.xp)) + "</span></div>" +
       '<div class="stat-chip"><strong>' + firstTry + "</strong><span>acertos na 1ª tentativa</span></div>" +
@@ -418,7 +418,7 @@
   });
 
   // ------------------------- início -------------------------
-  if (state && state.finished && E.masteredCount(state) >= 60) {
+  if (state && state.finished && E.masteredCount(state) >= QS.length) {
     // partida concluída anteriormente: mantém tela inicial com estatísticas
     hasSaved = true;
   }

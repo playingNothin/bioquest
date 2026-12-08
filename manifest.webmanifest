@@ -1,7 +1,7 @@
 {
   "name": "BioQuest — Desafio de Biologia",
   "short_name": "BioQuest",
-  "description": "Jogo interativo de Biologia com 60 questões, gamificação e suporte offline.",
+  "description": "Jogo interativo de Biologia com 120 questões, gamificação e suporte offline.",
   "lang": "pt-BR",
   "start_url": "./",
   "scope": "./",

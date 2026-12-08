@@ -21,17 +21,17 @@
 
   // ------------------------- constantes de conteúdo -------------------------
   var EXPECTED_BY_SUBCATEGORY = {
-    "Organização celular": 8,
-    "Ciclo celular": 7,
-    "Divisão celular": 10,
-    "Respiração celular": 4,
-    "Fermentação": 3,
-    "Fotossíntese": 4,
-    "Quimiossíntese": 3,
-    "Embriologia": 4,
-    "Métodos contraceptivos": 4,
-    "ISTs": 4,
-    "Tecidos": 9
+    "Organização celular": 18,
+    "Ciclo celular": 13,
+    "Divisão celular": 24,
+    "Respiração celular": 9,
+    "Fermentação": 7,
+    "Fotossíntese": 8,
+    "Quimiossíntese": 4,
+    "Embriologia": 13,
+    "Métodos contraceptivos": 7,
+    "ISTs": 6,
+    "Tecidos": 11
   };
   var CONTENT_BLOCKS = [
     { id: "nucleo", label: "Núcleo", subcategories: ["Organização celular"] },
@@ -41,7 +41,7 @@
     { id: "embriologia", label: "Embriologia, contracepção e ISTs", subcategories: ["Embriologia", "Métodos contraceptivos", "ISTs"] },
     { id: "histologia", label: "Histologia", subcategories: ["Tecidos"] }
   ];
-  var MILESTONES = [5, 15, 30, 45, 60];
+  var MILESTONES = [5, 15, 30, 45, 60, 90, 120];
   var LEVEL_THRESHOLDS = [0, 300, 800, 1500, 2500, 4000];
   var LEVEL_NAMES = ["Iniciante", "Explorador", "Pesquisador", "Cientista", "Mestre", "Lenda da Biologia"];
 
@@ -293,7 +293,7 @@
   function validateBank(questions) {
     var errors = [];
     if (!Array.isArray(questions)) return ["Banco não é uma lista"];
-    if (questions.length !== 60) errors.push("Esperadas 60 questões, encontradas " + questions.length);
+    if (questions.length !== 120) errors.push("Esperadas 120 questões, encontradas " + questions.length);
     var seen = {};
     var counts = {};
     questions.forEach(function (q, idx) {
